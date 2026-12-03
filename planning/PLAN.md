@@ -124,10 +124,10 @@ Teacher section is **public** (deliberate decision), just a separate menu branch
 
 1. **Skeleton:** Hugo + Relearn, DE/EN multilingual config, GitHub Actions → GitHub Pages, full navigation with stub pages. ✅ done, site live at [https://glandl.github.io/Coursebook-maker-reise-grade-9/](https://glandl.github.io/Coursebook-maker-reise-grade-9/)
 2. **Kompetenzmatrix** page (from §4, verified against the full Excel texts). ✅ done 2026-09-17, see `lehrkraefte/kompetenzmatrix`
-3. **P1 „Code & Gadget" fully written** — the exemplar that defines the format (phases, scaffolds, platform tabs, journal tasks, quiz). 🟢 student pages done 2026-09-17 (weeks 1–7, DE + EN, issue #5). Still open outside #5: board setup guide (#4), Kanban method page (#3), teacher lesson plans (#7: week 2 done 2026-09-23, weeks 3–7 open), classroom test on real hardware
-4. **One-page briefs for P2–P5** so the whole year is visible from day one.
-5. Then project by project: P2 → P3 → P4 → P5 + matching Selbstlern-Lernpfade, validated in class as the year progresses.
-6. **Gehäuse + Raumklima groundwork (decided 2026-12-03):** Werkzeuge → Löten and → Onshape, P1 extension "Gehäuse für dein Gadget" (DE first, EN right after), `server/` (docker-compose, ingest, README), parts list for 16 Messknoten, P2 renamed to `p2-raumklima` + new brief. P2 week pages follow in a separate session.
+3. **P1 „Code & Gadget" fully written** — the exemplar that defines the format (phases, scaffolds, platform tabs, journal tasks, quiz). 🟢 student pages done 2026-09-17 (weeks 1–7, DE + EN, issue #5). Still open outside #5: board setup guide (#4), Kanban method page (#3), teacher lesson plans (#14: week 2 done 2026-09-23, weeks 3–7 open; #7 is the separate Wochenraster year-overview issue), classroom test on real hardware
+4. **One-page briefs for P2–P5** so the whole year is visible from day one. 🟡 P2 done (see below), P3–P5 still stubs (#10, #11, #12)
+5. Then project by project: P2 → P3 → P4 → P5 + matching Selbstlern-Lernpfade, validated in class as the year progresses. 🟢 **P2 done 2026-12-03** (weeks 1–7, DE + EN, issue #9, Bausteine DE-only per PLAN.md §6); P3–P5 still open (#10, #11, #12)
+6. **Gehäuse + Raumklima groundwork (decided 2026-12-03):** Werkzeuge → Löten and → Onshape, P1 extension "Gehäuse für dein Gadget" (DE first, EN right after), `server/` (docker-compose, ingest, README), parts list for 16 Messknoten, P2 renamed to `p2-raumklima` + new brief. ✅ P2 week pages (#9) and the two Bausteine (`werkzeuge/bausteine/scd41-sensor`, `wlan-mqtt`, DE only) done 2026-12-03. Still open outside #9: first real run of the Docker stack, IT check of ports 1883/8001, head's permission for mounting in other rooms (all need physical/administrative access, not writable from this book).
 
 ## 8. Known risks
 

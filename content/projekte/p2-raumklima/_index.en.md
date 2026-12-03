@@ -50,4 +50,4 @@ In P2 the case has three fixed must-have stories: air has to reach the sensor (a
 - [Soldering & Perfboard]({{% relref "werkzeuge/loeten" %}}) — week 3
 - [Onshape]({{% relref "werkzeuge/onshape" %}}) — week 4
 
-> 🚧 The P2 week pages are under construction.
+- [Bausteine: SCD41]({{% relref path="werkzeuge/bausteine/scd41-sensor" lang="de" %}}) (DE) and [WLAN/MQTT]({{% relref path="werkzeuge/bausteine/wlan-mqtt" lang="de" %}}) (DE) — weeks 1–2

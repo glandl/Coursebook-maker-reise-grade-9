@@ -49,5 +49,4 @@ Das Gehäuse hat in P2 drei feste Muss-Stories: Die Luft muss zum Sensor kommen 
 - [Python & Thonny]({{% relref "werkzeuge/python-thonny" %}}) und [MicroPython-Boards]({{% relref "werkzeuge/micropython-boards" %}}) wie in P1
 - [Löten & Lochraster]({{% relref "werkzeuge/loeten" %}}) — Woche 3
 - [Onshape]({{% relref "werkzeuge/onshape" %}}) — Woche 4
-
-> 🚧 Die Wochenseiten für P2 sind in Arbeit.
+- [Bausteine: SCD41]({{% relref path="werkzeuge/bausteine/scd41-sensor" lang="de" %}}) und [WLAN/MQTT]({{% relref path="werkzeuge/bausteine/wlan-mqtt" lang="de" %}}) — Woche 1–2

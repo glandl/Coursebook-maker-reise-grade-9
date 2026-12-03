@@ -15,7 +15,7 @@ This page is the coursebook's **curriculum evidence**: for each of the **27 comp
 
 | Grade | Sem. | Competency (curriculum wording, translated) | Covered by | Status |
 | --- | --- | --- | --- | --- |
-| 9 | WS+SS | examine and name the path of data from collection to analysis, and by which actors it is used and collected for which purposes. | [P2 Indoor Climate]({{% relref "projekte/p2-raumklima" %}}) | 🔴 |
+| 9 | WS+SS | examine and name the path of data from collection to analysis, and by which actors it is used and collected for which purposes. | [P2 Indoor Climate]({{% relref "projekte/p2-raumklima" %}}) | 🟢 |
 | 10 | SS | carry out simple data modeling and queries and combine data from data stores. | [P4 Data Detectives]({{% relref "projekte/p4-datendetektive" %}}) on the P2 indoor-climate data (data for ML also in P3) | 🔴 |
 
 ## 02 Algorithms and Data Structures, Programming
@@ -40,13 +40,13 @@ This page is the coursebook's **curriculum evidence**: for each of the **27 comp
 
 | Grade | Sem. | Competency (curriculum wording, translated) | Covered by | Status |
 | --- | --- | --- | --- | --- |
-| 10 | WS | configure computer systems with peripherals, sensors or actuators as well as basic network functionality, and use them for real-world tasks. | [P1 Code & Gadget]({{% relref "projekte/p1-code-gadget" %}}) (device) + [P2 Indoor Climate]({{% relref "projekte/p2-raumklima" %}}) (network) | 🟡 |
+| 10 | WS | configure computer systems with peripherals, sensors or actuators as well as basic network functionality, and use them for real-world tasks. | [P1 Code & Gadget]({{% relref "projekte/p1-code-gadget" %}}) (device) + [P2 Indoor Climate]({{% relref "projekte/p2-raumklima" %}}) (network) | 🟢 |
 
 ## 05 Networks and Communication
 
 | Grade | Sem. | Competency (curriculum wording, translated) | Covered by | Status |
 | --- | --- | --- | --- | --- |
-| 9 | WS+SS | explain the basic idea of local networks and simple protocols, and independently integrate a device into a local network. | [P2 Indoor Climate]({{% relref "projekte/p2-raumklima" %}}) | 🔴 |
+| 9 | WS+SS | explain the basic idea of local networks and simple protocols, and independently integrate a device into a local network. | [P2 Indoor Climate]({{% relref "projekte/p2-raumklima" %}}) | 🟢 |
 | 11 | WS | explain different models for network communication (e.g. stateless/connection-oriented) and analyze network-based services, giving reasoned judgment on which technical prerequisites are needed for reliable use. | [P5 Web Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) (deepened in [Self-study: Layer Model]({{% relref "selbstlernen/stufenmodell" %}})) | 🔴 |
 
 ## 06 Human-Computer Interaction
@@ -66,7 +66,7 @@ This page is the coursebook's **curriculum evidence**: for each of the **27 comp
 
 | Grade | Sem. | Competency (curriculum wording, translated) | Covered by | Status |
 | --- | --- | --- | --- | --- |
-| 9 | WS+SS | create and adapt digital artifacts observing the separation of form and content, and reuse them responsibly with regard to intellectual property. | [P5 Web Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) (journal from P1 onward); supplementary: case ([P1 extension]({{% relref "projekte/p1-code-gadget/erweiterung-gehaeuse" %}}), mandatory in P2) | 🔴 |
+| 9 | WS+SS | create and adapt digital artifacts observing the separation of form and content, and reuse them responsibly with regard to intellectual property. | [P5 Web Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) (journal from P1 onward); supplementary: case ([P1 extension]({{% relref "projekte/p1-code-gadget/erweiterung-gehaeuse" %}}), mandatory in [P2]({{% relref "projekte/p2-raumklima/woche-04-gehaeuse-design" %}})) | 🟡 |
 | 10 | SS | produce multimedia artifacts with different approaches for groups of users (including inclusion), and justify the principles used. | [P5 Web Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) | 🔴 |
 | 11 | SS | design simple web-based applications, distinguish client-side and server-side parts, and adapt existing web artifacts in a targeted way. | [P5 Web Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) (web dashboard for the P2 indoor-climate data) | 🔴 |
 
@@ -88,7 +88,7 @@ This page is the coursebook's **curriculum evidence**: for each of the **27 comp
 
 | Grade | Sem. | Competency (curriculum wording, translated) | Covered by | Status |
 | --- | --- | --- | --- | --- |
-| 9 | WS+SS | explain which technical factors (e.g. computing power, data transfer, storage) affect the energy and resource consumption of digital systems, and design systems sustainably. | [P2 Indoor Climate]({{% relref "projekte/p2-raumklima" %}}) | 🔴 |
+| 9 | WS+SS | explain which technical factors (e.g. computing power, data transfer, storage) affect the energy and resource consumption of digital systems, and design systems sustainably. | [P2 Indoor Climate]({{% relref "projekte/p2-raumklima" %}}) | 🟢 |
 | 9 | — | describe central career fields of computer science and IT, assign typical tasks, and explain where computer science and AI play a role in (professional) daily life and in society. | [Self-study: Career Fields & Ethics]({{% relref "selbstlernen/berufsfelder-ethik" %}}) | 🔴 |
 | 10 | SS | explain how digital infrastructures (e.g. identity systems, platforms, eGovernment services, social media) are technically built and enable or limit societal participation, and give a reasoned assessment of the opportunities and risks of digital infrastructures. | [P3 AI Lab]({{% relref "projekte/p3-ki-labor" %}}) | 🔴 |
 | 11 | WS | sketch out computer systems considering different given interests and human needs, including from ethical and inclusive perspectives. | [Self-study: Career Fields & Ethics]({{% relref "selbstlernen/berufsfelder-ethik" %}}) + reflection in P3/P5 | 🔴 |

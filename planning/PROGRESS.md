@@ -4,6 +4,33 @@ Companion to `PLAN.md`. `PLAN.md` holds the settled design; this file tracks wha
 
 ---
 
+## 2026-12-03 · P2 Raumklima fully written, Wochenraster, rubric templates (issues #7, #8, #9)
+
+**Goal:** implement the three open issues against the current repo state: the P2 project is now the whole Raumklima/IoT rescope from the previous session, so it gets its full 7 weeks; #7 and #8 were untouched stubs.
+
+**Built**
+
+- `content/werkzeuge/bausteine/` (new chapter, DE only per PLAN.md §6): `scd41-sensor` (self-written MicroPython driver using the Sensirion CRC-8/command set, verified against the sensor's published CRC test vector and a mocked I2C round-trip) and `wlan-mqtt` (Wi-Fi connect + `umqtt.simple` publish to `raumklima/<raum>/<team>`, matching `server/ingest/ingest.py`'s exact payload schema and ACL). `werkzeuge/_index.en.md` notes the DE-only convention.
+- `content/projekte/p2-raumklima/woche-01` … `woche-07` (DE + EN, 14 files): kickoff/CO₂ · WLAN+MQTT (publish/subscribe, broker, ACL) · soldering the traffic light + sprint review 1 · whole-class Onshape (jigsaw with P1 extension alumni) + the new M4 "air reaches the sensor" story · final print/assembly/mounting · first Datasette SQL (`GROUP BY`, `strftime`) + TB11 airing-vs-heating and the node's own power draw · review & retro. Pico 2 W only throughout (ADR 0001), no board tabs. `_index.de/en.md` updated to drop the "under construction" notice.
+- `content/lehrkraefte/wochenraster.de/en.md` (issue #7): the 5 projects mapped onto the real 2026/27 calendar (Upper Austria/Salzburg semester-break group, holiday dates checked against bmb.gv.at), 33 teaching weeks against 34 nominal project weeks — the 1-week gap is resolved by merging P5's review+retro, same pattern P1 week 7 already uses. Flags the single-day holidays (Mariä Empfängnis, Christi Himmelfahrt, Fronleichnam) that fall inside an otherwise normal week, and notes that P1 ran longer in practice than this target grid.
+- `content/lehrkraefte/rubriken.de/en.md` (issue #8): four rubric templates (product, process, presentation, learning journal), four qualitative levels each, no points/grades (deferred by PLAN.md §5).
+- Kompetenzmatrix: the four P2-covered rows (TB 01/9, TB 04/10, TB 05/9, TB 11/9) and the TB 08/9 Gehäuse-supplementary row updated from 🔴/🟡 to 🟢/🟡, DE + EN.
+- Issue tracker cleanup (same session, before this implementation): closed #4 and fixed #5's stale checklist, rewrote #9 for the Raumklima rescope, updated #3/#6 checklists, opened #14 for the Verlaufspläne-weeks-3–7 work that PLAN.md/PROGRESS.md had been mislabeling as "#7".
+
+**Verified:** `hugo --gc` clean (DE 161 / EN 154 pages), all `relref`s resolve including the cross-language `lang="de"` links from EN pages into the DE-only Bausteine. `traffic_light_color`/`ampel_farbe` tested against all three CO₂ bands in both languages; the SCD41 driver's CRC-8 checked against Sensirion's published 0xBEEF→0x92 test vector and a full mocked I2C read returning the exact sample payload used in `server/README.md` (812 ppm, 22.4 °C, 41.2 %); the button edge-detector checked against a fake press/release/press sequence.
+
+**Not verified:** no physical hardware, Docker stack, or school network in this session — the SCD41/WLAN-MQTT code is correct against the datasheet and the server's own schema, but not run on a real Pico 2 W or against a live Mosquitto broker.
+
+**Open (tracked in issue #9, not resolvable from this repo):** first real run of the Docker stack (`docker compose up`, `zugaenge-anlegen.sh`, Mosquitto ACL), IT check of ports 1883/8001 on the school network, head's permission for mounting sensor nodes in other rooms.
+
+### Next steps (in order)
+
+1. Classroom test of the Bausteine and P2 week pages on real Pico 2 W + SCD41 hardware (first time this code touches a real sensor).
+2. Issue #10: P3 KI-Labor full project (next in the roadmap, PLAN.md §7 step 5).
+3. Issue #14: Verlaufspläne weeks 3–7 (teacher-facing lesson plans for P1, still missing).
+
+---
+
 ## 2026-12-03 · Lernjournal: date-based file names
 
 **Why:** students were unsure which week number they were in. Decided in a short grilling round (teacher):
