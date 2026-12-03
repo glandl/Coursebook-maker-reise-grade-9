@@ -13,8 +13,8 @@ Diese Seite ist der **Lehrplan-Nachweis** des Kursbuchs: Sie zeigt für jede der
 
 | Schulstufe | Sem. | Kompetenz (Lehrplan-Wortlaut) | Abgedeckt durch | Status |
 | --- | --- | --- | --- | --- |
-| 9 | WS+SS | den Weg von Daten von der Erfassung bis zur Analyse untersuchen und benennen, von welchen Akteurinnen und Akteuren sie zu welchen Zwecken genutzt und erfasst werden. | [P2 Wetterstation]({{% relref "projekte/p2-wetterstation" %}}) | 🔴 |
-| 10 | SS | einfache Datenmodellierung sowie Abfragen durchführen und Daten aus Datenbeständen zusammenführen. | [P4 Datendetektive]({{% relref "projekte/p4-datendetektive" %}}) (Daten für ML auch in P3) | 🔴 |
+| 9 | WS+SS | den Weg von Daten von der Erfassung bis zur Analyse untersuchen und benennen, von welchen Akteurinnen und Akteuren sie zu welchen Zwecken genutzt und erfasst werden. | [P2 Raumklima]({{% relref "projekte/p2-raumklima" %}}) | 🔴 |
+| 10 | SS | einfache Datenmodellierung sowie Abfragen durchführen und Daten aus Datenbeständen zusammenführen. | [P4 Datendetektive]({{% relref "projekte/p4-datendetektive" %}}) mit den Raumklima-Daten aus P2 (Daten für ML auch in P3) | 🔴 |
 
 ## 02 Algorithmen und Datenstrukturen, Programmierung
 
@@ -38,13 +38,13 @@ Diese Seite ist der **Lehrplan-Nachweis** des Kursbuchs: Sie zeigt für jede der
 
 | Schulstufe | Sem. | Kompetenz (Lehrplan-Wortlaut) | Abgedeckt durch | Status |
 | --- | --- | --- | --- | --- |
-| 10 | WS | Rechnersysteme mit Peripherie, Sensoren oder Aktoren sowie grundlegender Netzwerkfunktionalität konfigurieren und für lebensweltliche Aufgaben einsetzen. | [P1 Code & Gadget]({{% relref "projekte/p1-code-gadget" %}}) (Gerät) + [P2 Wetterstation]({{% relref "projekte/p2-wetterstation" %}}) (Netzwerk) | 🟡 |
+| 10 | WS | Rechnersysteme mit Peripherie, Sensoren oder Aktoren sowie grundlegender Netzwerkfunktionalität konfigurieren und für lebensweltliche Aufgaben einsetzen. | [P1 Code & Gadget]({{% relref "projekte/p1-code-gadget" %}}) (Gerät) + [P2 Raumklima]({{% relref "projekte/p2-raumklima" %}}) (Netzwerk) | 🟡 |
 
 ## 05 Netzwerke und Kommunikation
 
 | Schulstufe | Sem. | Kompetenz (Lehrplan-Wortlaut) | Abgedeckt durch | Status |
 | --- | --- | --- | --- | --- |
-| 9 | WS+SS | die Grundidee lokaler Netzwerke sowie einfache Protokolle erklären und ein Gerät eigenständig in ein lokales Netzwerk einbinden. | [P2 Wetterstation]({{% relref "projekte/p2-wetterstation" %}}) | 🔴 |
+| 9 | WS+SS | die Grundidee lokaler Netzwerke sowie einfache Protokolle erklären und ein Gerät eigenständig in ein lokales Netzwerk einbinden. | [P2 Raumklima]({{% relref "projekte/p2-raumklima" %}}) | 🔴 |
 | 11 | WS | unterschiedliche Modelle für Netzwerk-Kommunikation erklären (zB zustandslos/verbindungsorientiert) sowie netzbasierte Dienste analysieren und begründet beurteilen, welche technischen Voraussetzungen für eine zuverlässige Nutzung erforderlich sind. | [P5 Web-Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) (Vertiefung: [Selbstlernen: Stufenmodell]({{% relref "selbstlernen/stufenmodell" %}})) | 🔴 |
 
 ## 06 Mensch-Maschine Interaktion
@@ -64,15 +64,15 @@ Diese Seite ist der **Lehrplan-Nachweis** des Kursbuchs: Sie zeigt für jede der
 
 | Schulstufe | Sem. | Kompetenz (Lehrplan-Wortlaut) | Abgedeckt durch | Status |
 | --- | --- | --- | --- | --- |
-| 9 | WS+SS | digitale Artefakte unter Berücksichtigung der Trennung zwischen Form und Inhalt erstellen, anpassen und unter Berücksichtigung von geistigem Eigentum verantwortungsvoll weiterverwenden. | [P5 Web-Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) (Journal ab P1) | 🔴 |
+| 9 | WS+SS | digitale Artefakte unter Berücksichtigung der Trennung zwischen Form und Inhalt erstellen, anpassen und unter Berücksichtigung von geistigem Eigentum verantwortungsvoll weiterverwenden. | [P5 Web-Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) (Journal ab P1); ergänzend: Gehäuse ([P1-Erweiterung]({{% relref "projekte/p1-code-gadget/erweiterung-gehaeuse" %}}), Pflicht in P2) | 🔴 |
 | 10 | SS | multimediale Artefakte mit unterschiedlichen Zugängen bzgl. Gruppen von Benutzerinnen und Benutzern (auch unter Berücksichtigung von Inklusion) erzeugen und die verwendeten Prinzipien begründen. | [P5 Web-Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) | 🔴 |
-| 11 | SS | einfache webbasierte Anwendungen gestalten, client- und serverseitige Anteile unterscheiden und bestehende Webartefakte gezielt anpassen. | [P5 Web-Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) | 🔴 |
+| 11 | SS | einfache webbasierte Anwendungen gestalten, client- und serverseitige Anteile unterscheiden und bestehende Webartefakte gezielt anpassen. | [P5 Web-Portfolio]({{% relref "projekte/p5-web-portfolio" %}}) (Web-Dashboard für die Raumklima-Daten aus P2) | 🔴 |
 
 ## 09 Modellierung und Simulation
 
 | Schulstufe | Sem. | Kompetenz (Lehrplan-Wortlaut) | Abgedeckt durch | Status |
 | --- | --- | --- | --- | --- |
-| 9 | WS+SS | reale Objekte oder Situationen zustandsbasiert und ablauforientiert abstrahieren und modellieren. | [P1 Code & Gadget]({{% relref "projekte/p1-code-gadget" %}}) | 🟢 |
+| 9 | WS+SS | reale Objekte oder Situationen zustandsbasiert und ablauforientiert abstrahieren und modellieren. | [P1 Code & Gadget]({{% relref "projekte/p1-code-gadget" %}}); ergänzend: Gehäuse als parametrisches Modell ([P1-Erweiterung]({{% relref "projekte/p1-code-gadget/erweiterung-gehaeuse" %}}), Pflicht in P2) | 🟢 |
 
 ## 10 Privatsphäre, Sicherheit und Schutz
 
@@ -86,7 +86,7 @@ Diese Seite ist der **Lehrplan-Nachweis** des Kursbuchs: Sie zeigt für jede der
 
 | Schulstufe | Sem. | Kompetenz (Lehrplan-Wortlaut) | Abgedeckt durch | Status |
 | --- | --- | --- | --- | --- |
-| 9 | WS+SS | erklären, welche technischen Faktoren (zB Rechenleistung, Datenübertragung, Speicherung) den Energie- und Ressourcenverbrauch digitaler Systeme beeinflussen und Systeme nachhaltig gestalten. | [P2 Wetterstation]({{% relref "projekte/p2-wetterstation" %}}) | 🔴 |
+| 9 | WS+SS | erklären, welche technischen Faktoren (zB Rechenleistung, Datenübertragung, Speicherung) den Energie- und Ressourcenverbrauch digitaler Systeme beeinflussen und Systeme nachhaltig gestalten. | [P2 Raumklima]({{% relref "projekte/p2-raumklima" %}}) | 🔴 |
 | 9 | — | zentrale Berufsfelder der Informatik und der Informationstechnik beschreiben, typische Aufgaben zuordnen und erklären, wo Informatik und KI im (Berufs-)Alltag und in der Gesellschaft eine Rolle spielt. | [Selbstlernen: Berufsfelder & Ethik]({{% relref "selbstlernen/berufsfelder-ethik" %}}) | 🔴 |
 | 10 | SS | erklären, wie digitale Infrastrukturen (zB Identitätssysteme, Plattformen, eGovernment-Dienste, Soziale Medien) technisch aufgebaut sind und gesellschaftliche Teilhabe ermöglichen oder begrenzen, sowie die Chancen und Risiken digitaler Infrastrukturen begründet bewerten. | [P3 KI-Labor]({{% relref "projekte/p3-ki-labor" %}}) | 🔴 |
 | 11 | WS | skizzenhaft Informatiksysteme unter Berücksichtigung unterschiedlicher vorgegebener Interessen und menschlicher Bedürfnisse gestalten, unter anderem unter ethischen und inklusiven Gesichtspunkten. | [Selbstlernen: Berufsfelder & Ethik]({{% relref "selbstlernen/berufsfelder-ethik" %}}) + Reflexion in P3/P5 | 🔴 |
@@ -96,7 +96,7 @@ Diese Seite ist der **Lehrplan-Nachweis** des Kursbuchs: Sie zeigt für jede der
 | Ziel | Anzahl Kompetenzen |
 | --- | --- |
 | P1 Code & Gadget | 4 |
-| P2 Wetterstation / IoT | 3 |
+| P2 Raumklima / IoT | 3 |
 | P3 KI-Labor | 5 |
 | P4 Datendetektive | 4 |
 | P5 Web-Portfolio | 5 |

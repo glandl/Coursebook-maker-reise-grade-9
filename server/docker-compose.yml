@@ -1,0 +1,51 @@
+# Raumklima-Messnetz (P2): MQTT broker -> ingest -> SQLite -> Datasette
+# Start: docker compose up -d   ·   details: README.md
+name: raumklima
+
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.0.23
+    restart: unless-stopped
+    ports:
+      - "1883:1883"            # Messknoten -> broker (school network only)
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./mosquitto/acl:/mosquitto/config/acl:ro
+      - mosquitto-secrets:/mosquitto/secrets
+      - mosquitto-data:/mosquitto/data
+
+  ingest:
+    build: ./ingest
+    restart: unless-stopped
+    depends_on: [mosquitto]
+    environment:
+      MQTT_HOST: mosquitto
+      MQTT_USER: ingest
+      MQTT_PASSWORD_FILE: /run/secrets/ingest_password
+      DB_PATH: /data/raumklima.db
+      EXPORT_DIR: /export
+    volumes:
+      - ./data:/data
+      - ./export:/export
+      - ./secrets/ingest_password:/run/secrets/ingest_password:ro
+
+  datasette:
+    image: datasetteproject/datasette:0.65.6
+    restart: unless-stopped
+    depends_on: [ingest]
+    ports:
+      - "8001:8001"            # SQL in the browser + JSON API (school network only)
+    volumes:
+      - ./data:/data
+      - ./datasette/metadata.yml:/config/metadata.yml:ro
+    command: >
+      datasette serve /data/raumklima.db
+      --host 0.0.0.0 --port 8001
+      --metadata /config/metadata.yml
+      --setting sql_time_limit_ms 3000
+      --setting default_page_size 200
+      --cors
+
+volumes:
+  mosquitto-secrets:
+  mosquitto-data:

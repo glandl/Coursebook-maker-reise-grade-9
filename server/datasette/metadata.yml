@@ -1,0 +1,18 @@
+title: Raumklima-Messnetz
+description: CO₂, Temperatur und Luftfeuchte aus den Klassenzimmern (P2). Nur lesen.
+databases:
+  raumklima:
+    tables:
+      messwerte:
+        description: Ein Messwert pro Zeile, ungefähr einer pro Minute und Messknoten.
+        sort_desc: zeit
+        columns:
+          zeit: Ortszeit Wien, wann der Server den Messwert empfangen hat
+          zeit_utc: dieselbe Zeit in UTC
+          raum: Raumcode, z. B. R-12
+          team: Team-Kürzel des Messknotens
+          co2_ppm: CO₂-Gehalt der Luft in ppm (Außenluft etwa 420)
+          temperatur_c: Temperatur in °C
+          luftfeuchte_prozent: relative Luftfeuchte in %
+      verworfen:
+        description: Nachrichten, die nicht gespeichert wurden, mit Grund. Hier nachsehen, wenn eure Daten nicht ankommen.

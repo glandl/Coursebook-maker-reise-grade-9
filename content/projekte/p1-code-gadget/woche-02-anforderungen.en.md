@@ -127,7 +127,7 @@ To rewatch (German: branching, then both kinds of loops):
 | **Arduino** | robust, widespread | if the board is already there | **UNO R3** and **R4** cannot run MicroPython (the **Nano ESP32** can): then use [Wokwi]({{% relref "werkzeuge/wokwi-simulator" %}}) with a virtual ESP32 |
 
 {{% notice style="tip" title="Looking ahead" %}}
-In **P2 (weather station)** you send measurements over Wi-Fi. With an **ESP32** or **Pico W** you can keep using your board there. The micro:bit makes P1 easiest, but for P2 you will then need a second board.
+In **P2 (indoor climate)** you send measurements over Wi-Fi. With an **ESP32** or **Pico W** you can keep using your board there. The micro:bit makes P1 easiest, but for P2 you will then need a second board.
 {{% /notice %}}
 
 **Create the team repository:** one person creates a **private** repository `p1-gadget-<teamname>` on GitHub (with README), as in [Git & GitHub]({{% relref "werkzeuge/git-github" %}}) part 2 "create it yourself". Under **Settings → Collaborators** invite the other team members and the teacher. Code, requirements and state diagram live here; your **personal** journal stays in your `lernjournal`.

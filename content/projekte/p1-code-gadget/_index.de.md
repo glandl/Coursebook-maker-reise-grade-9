@@ -47,6 +47,7 @@ Am Ende von P1 kannst du …
 | 5 | Sprint 2 | Zustandsautomat in Code umsetzen · Verhalten durch Eingaben variieren |
 | 6 | Sprint 2 | Feinschliff, Testen, Doku · Präsentation vorbereiten |
 | 7 | **Review & Retro** | Präsentationen · Retrospektive · Journal-Abgabe |
+| ab 6 | *Erweiterung, freiwillig* | Für Teams, die fertig sind: [Gehäuse für dein Gadget]({{% relref "projekte/p1-code-gadget/erweiterung-gehaeuse" %}}), Lochrasterplatine löten, Gehäuse in Onshape konstruieren und drucken |
 
 ## Werkzeuge
 
@@ -55,6 +56,7 @@ Am Ende von P1 kannst du …
 - [Wokwi & Browser-Simulatoren]({{% relref "werkzeuge/wokwi-simulator" %}}) — Fallback ohne Hardware
 - [Git & GitHub]({{% relref "werkzeuge/git-github" %}}) und [Markdown]({{% relref "werkzeuge/markdown" %}}) — ab Woche 1 für das Lernjournal
 - [Lernjournal]({{% relref "projekte/lernjournal" %}}) — von Anfang an
+- [Löten & Lochraster]({{% relref "werkzeuge/loeten" %}}) und [Onshape]({{% relref "werkzeuge/onshape" %}}) — für die freiwillige Erweiterung
 
 ## Wochen
 

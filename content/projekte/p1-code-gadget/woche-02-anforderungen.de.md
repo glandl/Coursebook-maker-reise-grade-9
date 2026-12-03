@@ -127,7 +127,7 @@ Zum Nachschauen (Verzweigungen, dann beide Schleifenarten):
 | **Arduino** | robust, weit verbreitet | wenn das Board schon da ist | **UNO R3** und **R4** können kein MicroPython (der **Nano ESP32** schon): dann [Wokwi]({{% relref "werkzeuge/wokwi-simulator" %}}) mit virtuellem ESP32 |
 
 {{% notice style="tip" title="Blick nach vorn" %}}
-In **P2 (Wetterstation)** schickt ihr Messwerte über WLAN. Mit **ESP32** oder **Pico W** könnt ihr euer Board dort weiterverwenden. Mit micro:bit ist P1 am einfachsten, für P2 braucht ihr dann ein zweites Board.
+In **P2 (Raumklima)** schickt ihr Messwerte über WLAN. Mit **ESP32** oder **Pico W** könnt ihr euer Board dort weiterverwenden. Mit micro:bit ist P1 am einfachsten, für P2 braucht ihr dann ein zweites Board.
 {{% /notice %}}
 
 **Team-Repository anlegen:** Eine Person legt auf GitHub ein **privates** Repository `p1-gadget-<teamname>` an (mit README), wie in [Git & GitHub]({{% relref "werkzeuge/git-github" %}}) Teil 2 „Selbst anlegen". Unter **Settings → Collaborators** die anderen Teammitglieder und die Lehrkraft einladen. Code, Anforderungen und Zustandsdiagramm liegen hier, dein **persönliches** Journal bleibt in deinem `lernjournal`.

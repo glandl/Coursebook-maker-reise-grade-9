@@ -195,6 +195,6 @@ In progress
 {{< /question >}}
 {{< /quiz >}}
 
-## Outlook: P2 Weather Station
+## Outlook: P2 Indoor Climate
 
-Your board can now measure and react. In [P2]({{% relref "projekte/p2-wetterstation" %}}) it learns to **transmit**: sending measurements over Wi-Fi, storing and analysing them. If you built with an ESP32 or Pico W, you keep using the board, and `hardware.py` simply grows new functions. You take the resolutions from today's retrospective with you.
+Your board can now measure and react. In [P2]({{% relref "projekte/p2-raumklima" %}}) it becomes a **sensor node**: it measures CO₂, temperature and humidity in a classroom, shows with a traffic light when to air the room, and sends its readings over Wi-Fi to the school server. It also gets a case you design yourselves and 3D-print. Teams that are already done can start on that now in the [extension: case]({{% relref "projekte/p1-code-gadget/erweiterung-gehaeuse" %}}). If you built with an ESP32 or Pico W, you keep using the board, and `hardware.py` simply grows new functions. You take the resolutions from today's retrospective with you.

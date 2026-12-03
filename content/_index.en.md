@@ -8,7 +8,7 @@ Welcome to the **Maker Journey**: in one school year (2 lessons per week) you wi
 ## The five projects
 
 1. **Code & Gadget** – Python basics and your first interactive device
-2. **Weather Station / IoT** – sensors, networks and data
+2. **Indoor Climate / IoT** – sensor nodes in the classrooms, networks and data
 3. **AI Lab** – from decision trees to generative AI
 4. **Data Detectives** – SQL, encryption, privacy
 5. **Web Portfolio** – your own project website, developed with agile methods

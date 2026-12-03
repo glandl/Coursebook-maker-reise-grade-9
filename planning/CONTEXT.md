@@ -14,6 +14,14 @@ _Avoid_: group
 The interactive device a team builds in P1. It reacts to inputs, has states and responds through outputs.
 _Avoid_: device, project (the project is P1, the gadget is what a team builds in it)
 
+**Gehäuse** (case):
+The enclosure a team designs in Onshape and 3D-prints for its Gadget (optional extension in P1) or its Messknoten (mandatory in P2). It holds the board and the circuit, which is moved from the breadboard to a perfboard for this, and has openings for the inputs, outputs, sensors and the cable. It is a digital artefact the team creates itself, not part of the device's behaviour.
+_Avoid_: housing, box, enclosure, case (in German text)
+
+**Messknoten** (sensor node):
+The device a team builds in P2: a board with a climate sensor that measures CO₂, temperature and humidity in one classroom and sends its readings over the network. All Messknoten together form the class-wide measuring network.
+_Avoid_: Gadget (reserved for P1), weather station, sensor box
+
 **User Story**:
 A requirement written from a user's point of view ("Als … möchte ich …, damit …"), with a priority (Muss/Soll/Kann) and checkable acceptance criteria. A team's stories live in its `ANFORDERUNGEN.md`.
 _Avoid_: requirement, feature, task (a task is a Kanban card, not a story)
@@ -45,5 +53,5 @@ The graded help attached to each gap in a Gerüst, opened one at a time: Tipp 1 
 _Avoid_: hints, answers
 
 **Team-Kürzel** (team code):
-The anonymous identifier of a Team in planning material, formed from class and number (e.g. `4a-t3`). Never a student-chosen team name.
+The anonymous identifier of a Team in planning material, formed from class and number (e.g. `265a-team-03`). It is also the team's MQTT username in P2. Never a student-chosen team name.
 _Avoid_: team name (in planning material)

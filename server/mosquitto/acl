@@ -1,0 +1,14 @@
+# Who may do what. %u is the username = Team-Kürzel (e.g. 265a-team-03).
+# Topic layout: raumklima/<raum>/<team>, e.g. raumklima/R-12/265a-team-03
+
+# Every team may publish only under its own name, in any room.
+pattern write raumklima/+/%u
+pattern read  raumklima/+/%u
+
+# The ingest service reads everything.
+user ingest
+topic read raumklima/#
+
+# The teacher account reads everything (for mosquitto_sub when debugging).
+user lehrkraft
+topic read raumklima/#

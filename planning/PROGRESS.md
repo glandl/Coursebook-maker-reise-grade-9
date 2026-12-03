@@ -4,6 +4,31 @@ Companion to `PLAN.md`. `PLAN.md` holds the settled design; this file tracks wha
 
 ---
 
+## 2026-12-03 · Gehäuse extension and P2 Raumklima groundwork
+
+**Goal:** the first teams have finished P1. Grilling session on a follow-up topic (a case designed in Onshape), which turned into a re-plan of P2. All decisions are in `PLAN.md` ("Gehäuse and the P2 Messknoten"), `adr/0002`, `adr/0003`; new terms **Gehäuse** and **Messknoten** in `CONTEXT.md`.
+
+**Decisions (teacher)**
+
+- Gehäuse = **optional P1 extension** for early finishers (perfboard first, then Onshape + print), **mandatory in P2**, with one whole-class Onshape double lesson in P2 week 4 where the early finishers act as experts.
+- P2 is no longer "Wetterstation" but **Raumklima / IoT**: 16 Messknoten (Pico 2 W + SCD41 + CO₂ traffic light) in classrooms, MQTT over the 2.4 GHz WPA2 school WLAN to an on-prem Docker server. The data is reused in P4 (SQL) and P5 (web dashboard).
+- Curriculum: sheet 2 has no CAD wording (only the outdated sheet 1 has "3D Modellierung"), so the Gehäuse is only **supplementary** evidence for TB 08 grade 9 (digital artefacts, CC) and TB 09 grade 9.
+- Printers: Bambu Lab X1C + P1S. One test print + one final print per team.
+
+**Built**
+
+- `content/werkzeuge/loeten` and `content/werkzeuge/onshape` (DE + EN).
+- `content/projekte/p1-code-gadget/erweiterung-gehaeuse` (DE + EN), linked from the P1 overview and the week 7 outlook.
+- P2 folder renamed `p2-wetterstation` → `p2-raumklima` (aliases from the old URLs, both languages verified in the build), new P2 brief DE + EN, start page, week 2 mention and Kompetenzmatrix (DE + EN) updated, including the supplementary Gehäuse entries and the P2 data in TB 01 grade 10 / TB 08 grade 11.
+- `server/`: `docker-compose.yml` (Mosquitto 2.0.23, ingest, Datasette 0.65.6), ACL with one account per team, `zugaenge-anlegen.sh`, `ingest.py`, `export.py`, Datasette metadata, teacher README.
+- `planning/p2-teileliste.md`: parts for 16 + 2 Messknoten.
+
+**Verified:** `hugo --gc` clean (DE 131 / EN 133 pages), aliases redirect. `ingest.py` validation and storage and `export.py` tested with a local script (valid readings stored with Vienna local time + UTC, 7 kinds of bad messages land in `verworfen` with a reason, export drops `verworfen`). **Not verified:** the Docker stack itself (no Docker access in this session): `docker compose up`, `zugaenge-anlegen.sh` and the Mosquitto ACL need a first run on the server. The Onshape UI steps are written from documentation, not clicked through.
+
+**Open:** P2 week pages (separate session); SCD41 Baustein + WLAN/MQTT Baustein (Pico 2 W only, ADR 0001); IT check of ports 1883/8001; head's permission for mounting in other rooms.
+
+---
+
 ## 2026-11-16 · Baupläne for class 265b (8 teams)
 
 **Goal:** a `BAUPLAN.md` + `schaltung.svg` for each 265b team, in the same format as the 265a set, from the teacher-supplied `ANFORDERUNGEN.md`.

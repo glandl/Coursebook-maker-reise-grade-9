@@ -47,6 +47,7 @@ At the end of P1 you can …
 | 5 | Sprint 2 | Implement the state machine in code · vary behaviour through inputs |
 | 6 | Sprint 2 | Polish, test, document · prepare presentation |
 | 7 | **Review & Retro** | Presentations · retrospective · journal submission |
+| from 6 | *Extension, optional* | For teams that are done: [a case for your gadget]({{% relref "projekte/p1-code-gadget/erweiterung-gehaeuse" %}}), solder a perfboard, design the case in Onshape and print it |
 
 ## Tools
 
@@ -55,6 +56,7 @@ At the end of P1 you can …
 - [Wokwi & Browser Simulators]({{% relref "werkzeuge/wokwi-simulator" %}}) — fallback without hardware
 - [Git & GitHub]({{% relref "werkzeuge/git-github" %}}) and [Markdown]({{% relref "werkzeuge/markdown" %}}) — from week 1 for the learning journal
 - [Learning Journal]({{% relref "projekte/lernjournal" %}}) — from day one
+- [Soldering & Perfboard]({{% relref "werkzeuge/loeten" %}}) and [Onshape]({{% relref "werkzeuge/onshape" %}}) — for the optional extension
 
 ## Weeks
 

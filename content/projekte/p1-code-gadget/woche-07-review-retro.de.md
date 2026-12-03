@@ -193,6 +193,6 @@ In Arbeit
 {{< /question >}}
 {{< /quiz >}}
 
-## Ausblick: P2 Wetterstation
+## Ausblick: P2 Raumklima
 
-Euer Board kann jetzt messen und reagieren. In [P2]({{% relref "projekte/p2-wetterstation" %}}) lernt es **funken**: Messwerte über WLAN verschicken, speichern und auswerten. Wer mit ESP32 oder Pico W gebaut hat, verwendet das Board weiter, und `hardware.py` wächst einfach um neue Funktionen. Die Vorsätze aus der heutigen Retrospektive nehmt ihr mit.
+Euer Board kann jetzt messen und reagieren. In [P2]({{% relref "projekte/p2-raumklima" %}}) wird es zum **Messknoten**: Es misst CO₂, Temperatur und Luftfeuchte in einem Klassenzimmer, zeigt mit einer Ampel, wann gelüftet werden muss, und schickt die Messwerte über WLAN an den Schulserver. Dazu bekommt es ein selbst konstruiertes Gehäuse aus dem 3D-Drucker. Wer schon fertig ist, kann damit jetzt in der [Erweiterung: Gehäuse]({{% relref "projekte/p1-code-gadget/erweiterung-gehaeuse" %}}) anfangen. Wer mit ESP32 oder Pico W gebaut hat, verwendet das Board weiter, und `hardware.py` wächst einfach um neue Funktionen. Die Vorsätze aus der heutigen Retrospektive nehmt ihr mit.

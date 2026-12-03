@@ -25,12 +25,25 @@
 | # | Project | Duration | Themenbereiche (primary) | Idea |
 | --- | --------- | ---------- | -------------------------- | ------ |
 | P1 | **Code & Gadget** | ~7 weeks | TB 02, 04, 06, 09 | Python-Grundlagen; ein interaktives Gerät am Einplatinenrechner bauen (Zustandsautomat, Sensoren/Aktoren, Peripherie) |
-| P2 | **Wetterstation / IoT** | ~7 weeks | TB 04, 05, 01, 11 | Sensoren vernetzen, Daten erfassen → speichern → analysieren; Netzwerkgrundlagen; Energie & Nachhaltigkeit |
+| P2 | **Raumklima / IoT** | ~7 weeks | TB 04, 05, 01, 11, 08 | Jedes Team baut einen Messknoten (Pico 2 W + SCD41: CO₂, Temperatur, Luftfeuchte) mit selbst konstruiertem Gehäuse (Onshape, 3D-Druck); die Messknoten messen das Raumklima in den Klassen, Daten erfassen → speichern → analysieren; Netzwerkgrundlagen; Energie & Nachhaltigkeit (Lüften vs. Heizen). Die gesammelten Daten werden in P4 (SQL) und P5 (Web-Dashboard) weiterverwendet. Changed from "Wetterstation" on 2026-12-03. |
 | P3 | **KI-Labor** | ~7 weeks | TB 03, 01, 11 | Entscheidungsbäume, Perzeptron/ML-Verfahren, neuronale Netze, generative KI; EU AI Act, gesellschaftliche Teilhabe |
 | P4 | **Datendetektive** | ~6 weeks | TB 01, 10 | SQL & Datenmodellierung; Verschlüsselung, DSGVO-Sphären, OSINT & Datenfußabdruck |
 | P5 | **Web-Portfolio** | ~7 weeks | TB 08, 07, 05 | Agil entwickelte Website als Showcase aller Projekte; Anforderungen; client-/serverseitig; netzbasierte Dienste |
 
 Rhythm per project: **Kickoff/Anforderungen → Sprints (Bauen) → Review/Präsentation → Retrospektive + Journal-Abgabe.**
+
+### Gehäuse and the P2 Messknoten (decided 2026-12-03)
+
+Grilling session 2026-12-03, triggered by the first teams finishing P1 early. Terms in `CONTEXT.md`, reasons in `adr/0002` and `adr/0003`.
+
+- **Gehäuse in P1 = optional extension** for teams that are done, self-paced, ~2–3 double lessons + homework. Order: **move the circuit to a perfboard first** (soldered in pairs, connected to the Pico with female-to-female jumper cables), **then** design the Gehäuse in Onshape and print it. Teams may stop after the perfboard. Teams write their own Gehäuse User Stories.
+- **Gehäuse in P2 = mandatory** for every Messknoten. The book fixes three Muss stories (air reaches the sensor and the SCD41 is thermally separated from the Pico; the traffic light is visible from the back row; wall mounting with a USB cable entry); teams add their own design stories. The whole class gets **one Onshape double lesson in P2 week 4**, with the P1 early finishers as experts (Jigsaw).
+- **Tools:** Onshape Education (free, browser, students 14+ sign up themselves; DSGVO is the school's call). Printers: Bambu Lab X1C + P1S (256³ mm). Students commit STL to `gehaeuse/` in the team repo; the teacher slices and prints in PLA. **One test print** of a critical detail + **one final print** per team; any further print needs a written reason.
+- **Curriculum:** supplementary evidence for TB 08 grade 9 (the stronger anchor: model and print are digital artefacts; one CC remix with attribution + own CC licence) and TB 09 grade 9. See §4 and `adr/0003`.
+- **Messknoten hardware:** Pico 2 W + SCD41 (CO₂, temperature, humidity, I²C on GP4/GP5, address 0x62, already in the Kurs-Verkabelung) + CO₂ traffic light (LEDs on GP15/GP13/GP12) + button GP14, on a perfboard. 2 classes × 8 teams = **16 Messknoten**, one per room; first 2–3 run side by side in a reference room for a week (accuracy dataset for P4).
+- **Network and server:** school 2.4 GHz WPA2 WLAN (Pico 2 W cannot do WPA2-Enterprise). On-prem Docker server: **Mosquitto** (MQTT, one account per team with an ACL on `raumklima/<raum>/<team>`) → **ingest** (small Python script in `server/`) → **SQLite** → **Datasette** (read-only SQL in the browser + JSON API for P4 and P5). No Grafana (it would give away the P5 dashboard). Datasette is school-internal only; a **nightly export** (SQLite + CSV) goes to a GitHub repository for work at home. Rooms appear only as codes (`R-12`), nodes as Team-Kürzel; P4 uses "what can CO₂ data reveal about us?" as a DSGVO case.
+- **Runtime:** Messknoten stay mounted from P2 week ~4 to the end of the school year (needs the head's permission, a USB power supply per room, someone in each room allowed to unplug it).
+- **P2 week frame:** 1 kickoff + SCD41 on the breadboard · 2 WLAN + MQTT · 3 soldering + Sprint-Review 1 · 4 Onshape + Gehäuse design + test print · 5 final print, assembly, mounting · 6 first analysis in Datasette, TB 11 (ventilating vs. heating, the node's own power use) · 7 Review & Retro. If a Gehäuse isn't ready in week 4, the node is mounted without it and the case follows.
 
 ### Methods (recurring rituals, explained once in the book)
 
@@ -45,7 +58,7 @@ Rhythm per project: **Kickoff/Anforderungen → Sprints (Bauen) → Review/Präs
 | TB | Competency (short) | Grade col. | Covered by |
 | ---- | -------------------- | ------------ | ----------- |
 | 01 | Weg der Daten: Erfassung → Analyse untersuchen | 9 | **P2** |
-| 01 | Datenmodellierung, Abfragen, Daten aus Beständen gewinnen (SQL) | 10 | **P4** (Daten für ML auch in P3) |
+| 01 | Datenmodellierung, Abfragen, Daten aus Beständen gewinnen (SQL) | 10 | **P4** on the P2 Raumklima data (Daten für ML auch in P3) |
 | 02 | Algorithmen in textbasierter Sprache umsetzen | 9 | **P1** |
 | 02 | Algorithmen mit geeigneten Datenstrukturen implementieren | 10 | **Selbstlernen** + Praxis in P3/P4 |
 | 02 | Programmcode analysieren, verbessern/korrigieren | 11 | **Selbstlernen** + Code-Reviews in allen Projekten |
@@ -60,10 +73,10 @@ Rhythm per project: **Kickoff/Anforderungen → Sprints (Bauen) → Review/Präs
 | 06 | Einfache interaktive Systeme bauen, Systemverhalten variieren | 10 | **P1** |
 | 06 | Interaktionsformen beschreiben und vergleichen | 11 | **Selbstlernen** |
 | 07 | Anforderungen in natürlicher Sprache und einfachen grafischen Notationen nachvollziehen | 10 | **P5** (geübt ab P1-Kickoff) |
-| 08 | Digitale Artefakte: Form/Inhalt-Trennung, geistiges Eigentum, CC | 9 | **P5** (Journal ab P1) |
+| 08 | Digitale Artefakte: Form/Inhalt-Trennung, geistiges Eigentum, CC | 9 | **P5** (Journal ab P1) + supplementary: **Gehäuse** (P1 extension, mandatory in P2: 3D model and print are digital artefacts; remix a CC part with attribution, license own model) |
 | 08 | Multimediale Artefakte, Inklusion, Prinzipien begründen | 10 | **P5** |
-| 08 | Webbasierte Anwendungen, client-/serverseitig, agile Methoden | 11 | **P5** |
-| 09 | Zustandsbasiert und ablauforientiert abstrahieren/modellieren | 9 | **P1** |
+| 08 | Webbasierte Anwendungen, client-/serverseitig, agile Methoden | 11 | **P5** (Web-Dashboard for the P2 Raumklima data) |
+| 09 | Zustandsbasiert und ablauforientiert abstrahieren/modellieren | 9 | **P1** + supplementary: **Gehäuse** (abstracting a real object into a parametric model; only a supplement, the wording is state/flow-based) |
 | 10 | Sphären der Privatheit, DSGVO, eigenes Verhalten begründen | 9 | **P4** |
 | 10 | Symmetrische/asymmetrische Verschlüsselung, Authentifizierung | 10 | **P4** |
 | 10 | OSINT, Datenfußabdruck | 11 | **P4** |
@@ -113,6 +126,7 @@ Teacher section is **public** (deliberate decision), just a separate menu branch
 3. **P1 „Code & Gadget" fully written** — the exemplar that defines the format (phases, scaffolds, platform tabs, journal tasks, quiz). 🟢 student pages done 2026-09-17 (weeks 1–7, DE + EN, issue #5). Still open outside #5: board setup guide (#4), Kanban method page (#3), teacher lesson plans (#7: week 2 done 2026-09-23, weeks 3–7 open), classroom test on real hardware
 4. **One-page briefs for P2–P5** so the whole year is visible from day one.
 5. Then project by project: P2 → P3 → P4 → P5 + matching Selbstlern-Lernpfade, validated in class as the year progresses.
+6. **Gehäuse + Raumklima groundwork (decided 2026-12-03):** Werkzeuge → Löten and → Onshape, P1 extension "Gehäuse für dein Gadget" (DE first, EN right after), `server/` (docker-compose, ingest, README), parts list for 16 Messknoten, P2 renamed to `p2-raumklima` + new brief. P2 week pages follow in a separate session.
 
 ## 8. Known risks
 
