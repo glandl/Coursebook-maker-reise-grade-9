@@ -110,3 +110,7 @@ while True:
 ## Was die Zahlen bedeuten
 
 Die CO₂-Konzentration in Innenräumen gilt laut Umweltbundesamt bis **1000 ppm** als gut, ab **2000 ppm** als deutlich erhöht. Dazwischen (**1000–2000 ppm**) wird gelüftet. Das ist genau die Einteilung, die der Messknoten in [P2 Woche 3]({{% relref "projekte/p2-raumklima/woche-03-loeten-review" %}}) als Ampel umsetzt.
+
+## Zum Weiterlesen
+
+- [Sensirion SCD41-Produktseite](https://sensirion.com/products/catalog/SCD41/) (Englisch): Datenblatt und Messbereich (400–5000 ppm) des Herstellers.

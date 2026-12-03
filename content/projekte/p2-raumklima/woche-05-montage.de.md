@@ -84,6 +84,41 @@ Wo genau hängt euer Messknoten (Raumcode), und zeigt die Ampel einen plausiblen
 
 Commit-Nachricht: `P2 <Datum>: Montage, Messknoten hängt`.
 
+## Quiz
+
+{{< quiz title="Quiz · Woche 5 (P2)" >}}
+{{< question correct="2" >}}
+Warum braucht der Deckel in Onshape **Extrude, New** statt **Extrude, Add**?
+---
+New ist schneller zu berechnen.
+Add würde den Deckel mit dem Unterteil zu einem einzigen, untrennbaren Körper verschmelzen.
+New erlaubt mehr Variablen.
+Es gibt keinen Unterschied, beide Optionen tun dasselbe.
+---
+Deckel und Unterteil müssen zwei **eigenständige** Teile bleiben, sonst lässt sich das Gehäuse nie wieder öffnen.
+{{< /question >}}
+{{< question correct="3" >}}
+Warum wird das Testprotokoll aus `TESTS.md` diesmal **mit geschlossenem Gehäuse** wiederholt?
+---
+Weil das Testprotokoll mit offenem Gehäuse ungültig wird.
+Weil die Lehrkraft das vorschreibt, ohne fachlichen Grund.
+Weil das Gehäuse Dinge verändern kann, die am offenen Steckbrett nicht auffallen (Luftzirkulation, Tastendruck, Ampel-Sichtbarkeit).
+Weil der Code sich beim Einbau ins Gehäuse ändert.
+---
+Genau wie in der P1-Erweiterung: Der Code bleibt gleich, aber das Gehäuse selbst kann neue Probleme verursachen.
+{{< /question >}}
+{{< question correct="1" >}}
+Wer bohrt Löcher für die Wandmontage des Messknotens?
+---
+Die Lehrkraft oder eine befugte Person, nicht die Schüler:innen eigenständig.
+Jedes Team selbstständig, sobald das Gehäuse fertig ist.
+Der Hausmeister allein, ohne Absprache mit der Lehrkraft.
+Niemand, der Messknoten wird nur angelehnt.
+---
+Bohren ist Sache der Lehrkraft oder einer befugten Person — eine Sicherheitsregel, keine technische Einschränkung.
+{{< /question >}}
+{{< /quiz >}}
+
 ## Bis nächste Woche
 
 - Journalauftrag 5 committen, README.md um einen Abschnitt **Gehäuse** ergänzen (wie in P1).

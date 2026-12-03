@@ -84,6 +84,41 @@ Exactly where does your sensor node hang (room code), and does the traffic light
 
 Commit message: `P2 <date>: assembly, sensor node mounted`.
 
+## Quiz
+
+{{< quiz title="Quiz · Week 5 (P2)" >}}
+{{< question correct="2" >}}
+Why does the lid in Onshape need **Extrude, New** instead of **Extrude, Add**?
+---
+New is faster to compute.
+Add would merge the lid and the base into one single, inseparable body.
+New allows more variables.
+There's no difference, both options do the same thing.
+---
+The lid and the base have to stay two **separate** parts, or the case could never be opened again.
+{{< /question >}}
+{{< question correct="3" >}}
+Why is the test report from `TESTS.md` repeated this time **with the case closed**?
+---
+Because the test report with the case open becomes invalid.
+Because the teacher requires it, with no technical reason.
+Because the case can change things that don't show up on the open breadboard (air circulation, button press, traffic-light visibility).
+Because the code changes when it's built into the case.
+---
+Just like in the P1 extension: the code stays the same, but the case itself can cause new problems.
+{{< /question >}}
+{{< question correct="1" >}}
+Who drills the holes for mounting the sensor node on the wall?
+---
+The teacher or an authorized person, not students on their own.
+Each team on its own, once the case is ready.
+The caretaker alone, without checking with the teacher.
+Nobody, the sensor node is just leaned against the wall.
+---
+Drilling is the teacher's or an authorized person's job — a safety rule, not a technical restriction.
+{{< /question >}}
+{{< /quiz >}}
+
 ## Before next week
 
 - Commit journal task 5, add a **Case** section to README.md (as in P1).

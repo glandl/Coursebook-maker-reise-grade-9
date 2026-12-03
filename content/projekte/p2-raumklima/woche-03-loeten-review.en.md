@@ -18,7 +18,7 @@ Also today: **what are we showing at the review?** At minimum: the traffic light
 
 ## 2. Hardware layer for the sensor node (15 min)
 
-The sensor node doesn't need a `hardware.py` for several boards — just the **Pico 2 W**, see [ADR 0001](https://github.com/glandl/Coursebook5-informatics/blob/master/planning/adr/0001-bausteine-pico-2-w-only.md) (DE). The traffic-light functions still go into their own `hardware.py`, separate from `scd41.py` and `wifi_mqtt.py`: that keeps `logic.py` testable, exactly as in P1.
+The sensor node doesn't need a `hardware.py` for several boards — just the **Pico 2 W**, see [ADR 0001](https://github.com/glandl/Coursebook5-informatics/blob/master/planning/adr/0001-bausteine-pico-2-w-only.md) (DE). The traffic-light functions still go into their own `hardware.py`, separate from `scd41.py` and `wlan_mqtt.py`: that keeps `logic.py` testable, exactly as in P1. (`scd41.py` and `wlan_mqtt.py` are the German-only Baustein files from weeks 1–2, so their function names — `start`/`bereit`/`lesen`, `verbinden`/`senden` — stay German on this page too.)
 
 **Wiring** (USB unplugged):
 
@@ -63,7 +63,7 @@ Test briefly on the breadboard: type `traffic_light("RED")`, then `traffic_light
 Your `traffic_light_color(co2)` from week 1 now moves into its own `logic.py` (a pure function, no hardware), `main.py` wires everything together:
 
 ```python
-# logic.py – no imports from hardware, scd41 or wifi_mqtt!
+# logic.py – no imports from hardware, scd41 or wlan_mqtt!
 
 def traffic_light_color(co2):
     if co2 < 1000:
@@ -77,23 +77,23 @@ def traffic_light_color(co2):
 # main.py
 from hardware import traffic_light
 from logic import traffic_light_color
-from scd41 import start, ready, read
-from wifi_mqtt import connect, send
+from scd41 import start, bereit, lesen
+from wlan_mqtt import verbinden, senden
 import time
 
 TEAM = "<your team code>"
 ROOM = "<room code>"
 
-connect(TEAM, "<MQTT password>")
+verbinden(TEAM, "<MQTT password>")
 start()
 
 while True:
-    if ready():
-        result = read()
+    if bereit():
+        result = lesen()
         if result:
             co2, temperature, humidity = result
             traffic_light(traffic_light_color(co2))
-            send(ROOM, TEAM, co2, temperature, humidity)
+            senden(ROOM, TEAM, co2, temperature, humidity)
     time.sleep(60)
 ```
 

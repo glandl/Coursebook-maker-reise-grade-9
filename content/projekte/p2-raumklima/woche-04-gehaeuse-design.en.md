@@ -28,7 +28,7 @@ so that the readings are accurate.
 - [ ] There's at least 1 cm of distance or a divider between the SCD41 and the Pico.
 ```
 
-The Pico and the Wi-Fi chip get noticeably warm during operation. If the SCD41 sits too close to them, it measures the **electronics**, not the room — a classic mistake in home-built sensor boxes.
+The Pico and the Wi-Fi chip get noticeably warm during operation. If the SCD41 sits too close to them, it measures the **electronics**, not the room — a classic mistake in home-built measuring devices.
 
 ## 3. Measure (15 min)
 
@@ -90,6 +90,41 @@ What did you learn from, or pass on to, the other role in the jigsaw today?
 {{% /notice %}}
 
 Commit message: `P2 <date>: case base, test print`.
+
+## Quiz
+
+{{< quiz title="Quiz · Week 4 (P2)" >}}
+{{< question correct="3" >}}
+Why is the case mandatory for every team in P2, but only an optional extension in P1?
+---
+Because Onshape wasn't available yet in P1.
+Because there was no room for a case in P1.
+Because every sensor node hangs on the wall and has to protect and display the sensor and traffic light, not just be an extra for fast teams.
+Because the teacher simply forgot the case in P1.
+---
+The P1 gadget stays on the desk. The sensor node hangs permanently in the classroom, so it needs a fixed, safe place.
+{{< /question >}}
+{{< question correct="1" >}}
+Why does the SCD41 need distance from the Pico inside the case (story M4)?
+---
+The Pico gets warm during operation, and the sensor would otherwise measure the electronics instead of the room air.
+The Pico interferes with the sensor's Wi-Fi signal.
+Without distance, the perfboard wouldn't fit in the case.
+The SCD41 needs room for a display.
+---
+Heat right next to the sensor skews the temperature reading and, with it, the CO2 reading.
+{{< /question >}}
+{{< question correct="4" >}}
+Why print only the most critical corner as a test, instead of printing the whole case right away?
+---
+A full print isn't technically possible.
+The teacher only allows small prints.
+Smaller prints need less license fees.
+A full print takes over an hour — if the most critical spot doesn't fit, that time was wasted.
+---
+Same principle as the P1 extension: test the riskiest geometry first, then start the full print.
+{{< /question >}}
+{{< /quiz >}}
 
 ## Before next week
 

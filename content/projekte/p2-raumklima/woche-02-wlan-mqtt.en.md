@@ -45,16 +45,20 @@ Every team has its own account on the server and, per the **Access Control List 
 
 Follow [Baustein: WLAN und MQTT]({{% relref path="werkzeuge/bausteine/wlan-mqtt" lang="de" %}}) (DE): install the library, enter the Wi-Fi credentials and server address from the teacher, use your **team code** and **MQTT password**.
 
+{{% notice style="note" title="German function names" %}}
+`wlan_mqtt.py` is the Baustein file itself, written in German — its function names (`verbinden`, `senden`) stay German here too, since you save the exact same file the German page links to. The teacher pages still explain every parameter in English.
+{{% /notice %}}
+
 **Test run:** send **a single** reading (not in a loop) and check in with the teacher. They'll confirm in Datasette whether your message arrived.
 
 ```python
-from wlan_mqtt import connect, send
+from wlan_mqtt import verbinden, senden
 
 TEAM = "<your team code>"
 ROOM = "<room code from the teacher>"
 
-connect(TEAM, "<your MQTT password>")
-send(ROOM, TEAM, co2=500, temperature=21.0, humidity=40.0)
+verbinden(TEAM, "<your MQTT password>")
+senden(ROOM, TEAM, 500, 21.0, 40.0)
 print("sent")
 ```
 
@@ -65,22 +69,22 @@ If the message doesn't arrive, the checklist in the [Baustein]({{% relref path="
 Now combine week 1 (SCD41) and the test run above into a continuous loop that sends **once a minute**:
 
 ```python
-from scd41 import start, ready, read
-from wlan_mqtt import connect, send
+from scd41 import start, bereit, lesen
+from wlan_mqtt import verbinden, senden
 import time
 
 TEAM = "<your team code>"
 ROOM = "<room code>"
 
-connect(TEAM, "<MQTT password>")
+verbinden(TEAM, "<MQTT password>")
 start()
 
 while True:
-    if ready():
-        result = read()
+    if bereit():
+        result = lesen()
         if result:
             co2, temperature, humidity = result
-            send(ROOM, TEAM, co2, temperature, humidity)
+            senden(ROOM, TEAM, co2, temperature, humidity)
             print("sent:", co2, "ppm")
     time.sleep(60)
 ```

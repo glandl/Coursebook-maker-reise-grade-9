@@ -28,7 +28,7 @@ damit die Werte stimmen.
 - [ ] Zwischen SCD41 und Pico liegt mindestens 1 cm Abstand oder ein Steg.
 ```
 
-Pico und WLAN-Chip werden im Betrieb spürbar warm. Sitzt der SCD41 zu nahe daran, misst er die **Elektronik**, nicht den Raum — ein klassischer Fehler bei selbstgebauten Sensorboxen.
+Pico und WLAN-Chip werden im Betrieb spürbar warm. Sitzt der SCD41 zu nahe daran, misst er die **Elektronik**, nicht den Raum — ein klassischer Fehler bei selbstgebauten Messgeräten.
 
 ## 3. Vermessen (15 min)
 
@@ -90,6 +90,41 @@ Was hast du heute von/an die andere Rolle im Gruppenpuzzle gelernt oder weiterge
 {{% /notice %}}
 
 Commit-Nachricht: `P2 <Datum>: Gehäuse-Unterteil, Testdruck`.
+
+## Quiz
+
+{{< quiz title="Quiz · Woche 4 (P2)" >}}
+{{< question correct="3" >}}
+Warum ist das Gehäuse in P2 für alle Teams Pflicht, in P1 aber nur eine optionale Erweiterung?
+---
+Weil Onshape in P1 noch nicht verfügbar war.
+Weil in P1 kein Platz für ein Gehäuse war.
+Weil jeder Messknoten an der Wand hängt und Sensor sowie Ampel schützen und zeigen muss, nicht nur ein Extra für schnelle Teams ist.
+Weil die Lehrkraft das Gehäuse in P1 einfach vergessen hat.
+---
+Im Gadget aus P1 bleibt alles auf dem Tisch. Der Messknoten hängt dauerhaft im Klassenzimmer, dafür braucht er einen festen, sicheren Platz.
+{{< /question >}}
+{{< question correct="1" >}}
+Warum braucht der SCD41 im Gehäuse Abstand zur Pico (Story M4)?
+---
+Die Pico wird im Betrieb warm, und der Sensor würde sonst die Elektronik statt die Raumluft messen.
+Die Pico stört das WLAN-Signal des Sensors.
+Ohne Abstand passt die Lochrasterplatine nicht ins Gehäuse.
+Der SCD41 braucht Platz für ein Display.
+---
+Wärme in unmittelbarer Nähe verfälscht die Temperatur- und damit auch die CO₂-Messung.
+{{< /question >}}
+{{< question correct="4" >}}
+Wozu dient der Testdruck nur der kritischsten Ecke, statt gleich das ganze Gehäuse zu drucken?
+---
+Ein ganzer Druck ist technisch nicht möglich.
+Die Lehrkraft erlaubt nur kleine Drucke.
+Kleinere Drucke brauchen weniger Lizenzgebühren.
+Ein ganzer Druck dauert über eine Stunde — passt die kritischste Stelle nicht, war die Zeit sonst umsonst.
+---
+Dasselbe Prinzip wie in der P1-Erweiterung: zuerst die riskanteste Geometrie testen, dann erst den vollen Druck starten.
+{{< /question >}}
+{{< /quiz >}}
 
 ## Bis nächste Woche
 

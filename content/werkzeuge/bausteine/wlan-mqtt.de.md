@@ -7,7 +7,7 @@ Damit euer Messknoten Messwerte an den Schulserver schickt, braucht er zwei Ding
 
 {{% notice style="info" title="Was du am Ende hast" %}}
 - Dein Pico 2 W verbindet sich mit dem Schul-WLAN.
-- `wlan_mqtt.py` stellt die Funktionen `verbinden()` und `senden(raum, team, werte)` bereit.
+- `wlan_mqtt.py` stellt die Funktionen `verbinden()` und `senden(raum, team, co2, temperatur, luftfeuchte)` bereit.
 - Ein Testmesswert kommt nachweislich am Schulserver an (die Lehrkraft prüft das in Datasette).
 {{% /notice %}}
 

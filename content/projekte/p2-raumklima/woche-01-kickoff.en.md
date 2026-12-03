@@ -70,14 +70,18 @@ Add **2–3 of your own** should-have or could-have stories, e.g. an exact numer
 
 Wire up the sensor per [Baustein: SCD41]({{% relref path="werkzeuge/bausteine/scd41-sensor" lang="de" %}}) (DE) (four wires, I²C on GP4/GP5) and save `scd41.py` **to the board**.
 
+{{% notice style="note" title="German function names" %}}
+`scd41.py` is the Baustein file itself, written in German (the Bausteine section is German-only for now, see [Werkzeuge]({{% relref "werkzeuge" %}})). Its function names (`start`, `bereit`, `lesen`) stay German even on this English page, because you save the exact same file to your board that the German page links to — renaming the functions here would break the import.
+{{% /notice %}}
+
 ```python
-from scd41 import start, ready, read
+from scd41 import start, bereit, lesen
 import time
 
 start()
 while True:
-    if ready():
-        result = read()
+    if bereit():
+        result = lesen()
         if result:
             co2, temperature, humidity = result
             print(co2, "ppm ·", temperature, "°C ·", humidity, "%")
