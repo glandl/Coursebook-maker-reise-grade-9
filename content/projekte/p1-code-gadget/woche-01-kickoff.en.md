@@ -174,18 +174,19 @@ Edit the `README.md` in the browser (pencil icon) so that it looks like this, wi
 Class: <class> · School year 2026/27 · Maker Journey
 
 ## Entries
-- [P1 week 1](p1/woche-01.md)
+- [P1 · <date> · Kickoff](p1/woche-YYYYMMDD.md)
 ```
 
 Check the **Preview** tab, then **Commit changes** with the message `README: name and class`. Your first commit.
 
 ## 5. Journal task 1 (15 min)
 
-In the repository create the file `p1/woche-01.md` (**Add file → Create new file**, the slash creates the folder) and write your first entry:
+In the repository create the file `p1/woche-YYYYMMDD.md` with today's date (e.g. `p1/woche-20260914.md`, see [file names]({{% relref "projekte/lernjournal" %}}#file-names)) (**Add file → Create new file**, the slash creates the folder) and write your first entry:
 
 {{% notice style="primary" title="Journal task 1 · Starting point" icon="book" %}}
 ```markdown
-# P1 · Week 1 · <date>
+# P1 · <date> · Kickoff
+Book page: [Week 1 · Kickoff]({{% ref "projekte/p1-code-gadget/woche-01-kickoff" %}})
 
 ## Expectations
 What do you expect from the Maker Journey? What can you already do
@@ -201,11 +202,11 @@ What worked today, where did you get stuck?
 
 ## Evidence
 Screenshot of switch.py: upload into the images/ folder and
-embed it here: ![switch.py](../images/p1-w01-switch.png)
+embed it here: ![switch.py](../images/p1-YYYYMMDD-switch.png)
 ```
 {{% /notice %}}
 
-Commit message: `P1 week 1: first entry`. If the screenshot upload does not work out today, catch up on it by next week.
+Commit message: `P1 <date>: first entry`. If the screenshot upload does not work out today, catch up on it by next week.
 
 If you need inspiration for gadget ideas: this is what a micro:bit can do (German).
 

@@ -198,7 +198,8 @@ Nehmt heute ein **Handyvideo** (30 s) von der funktionierenden Demo auf. Wenn am
 
 {{% notice style="primary" title="Journalauftrag 6 · Fehler und Rolle" icon="book" %}}
 ```markdown
-# P1 · Woche 6 · <Datum>
+# P1 · <Datum> · Testen, Code-Review, Präsentation
+Buchseite: [Woche 6 · Testen, Code-Review, Präsentation]({{% ref "projekte/p1-code-gadget/woche-06-testen-doku" %}})
 
 ## Ein Fehler, den wir gefunden haben
 Wie ist er aufgefallen (Test, Testprotokoll, Code-Review, Zufall)?
@@ -213,7 +214,7 @@ Was ist dein Beitrag zum Gadget? Verlinke einen Commit oder eine Datei.
 ```
 {{% /notice %}}
 
-Commit-Nachricht: `P1 Woche 6: Tests und Review`.
+Commit-Nachricht: `P1 <Datum>: Tests und Review`.
 
 ## Quiz
 

@@ -302,7 +302,8 @@ The **sprint review** is an interim presentation: you show what **works**, not w
 
 {{% notice style="primary" title="Journal task 4 · Model and review" icon="book" %}}
 ```markdown
-# P1 · Week 4 · <date>
+# P1 · <date> · Sensors, State Diagram, Sprint Review
+Book page: [Week 4 · Sensors, State Diagram, Sprint Review]({{% ref "projekte/p1-code-gadget/woche-04-sensoren-review" %}})
 
 ## Our model
 State diagram of your gadget (photo or Mermaid block).
@@ -318,7 +319,7 @@ and what you are changing in sprint 2 because of it.
 ```
 {{% /notice %}}
 
-Commit message: `P1 week 4: state diagram and review`.
+Commit message: `P1 <date>: state diagram and review`.
 
 ## Quiz
 

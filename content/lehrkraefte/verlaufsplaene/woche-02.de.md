@@ -17,7 +17,7 @@ Diese Stunde hat zwei Hälften: **Python-Werkstatt** (Variablen, Verzweigungen, 
 
 ## Vor der Stunde: Commit-Check
 
-Das ist ab jetzt Routine (siehe [Woche 1]({{% relref "lehrkraefte/verlaufsplaene/woche-01" %}})): Submissions-Seite des Assignments in Classroom 50 öffnen (Seite neu laden!) und durchsehen, wer `p1/woche-01.md` gepusht hat.
+Das ist ab jetzt Routine (siehe [Woche 1]({{% relref "lehrkraefte/verlaufsplaene/woche-01" %}})): Submissions-Seite des Assignments in Classroom 50 öffnen (Seite neu laden!) und durchsehen, wer den Eintrag zur letzten Stunde (`p1/woche-JJJJMMTT.md` mit deren Datum) gepusht hat.
 
 - [ ] Liste der Personen **ohne Commit** notieren. Diese Woche ist der häufigste Grund kein Unwille, sondern ein **nicht fertiges Konto** (Bestätigungsmail, Benutzername, Roster-Eintrag).
 - [ ] Für diese Personen Nacharbeit einplanen: Roster ergänzen und erneut hochladen, Assignment-Link nochmals schicken. In der Stunde selbst kann das eine fortgeschrittene Person in der Python-Phase übernehmen (siehe Differenzierung).
@@ -65,7 +65,7 @@ Das ist ab jetzt Routine (siehe [Woche 1]({{% relref "lehrkraefte/verlaufsplaene
 | 35–50 | **Team & Board** | Hardware-Bestand an der Tafel zeigen, Boardtabelle in 3 min durchgehen (Stärken, nicht Pinouts), Hinweis auf P2/WLAN geben. Teams bilden lassen, **Timer auf 8 min**. Danach Team-Liste am Beamer ausfüllen. Übrig gebliebene Personen selbst zuordnen, nicht ausdiskutieren lassen. Eine Person pro Team legt das private Repo `p1-gadget-<teamname>` an und lädt Team plus Lehrkraft als Collaborator ein. | Team bilden, Board wählen, Repo anlegen, Einladungen annehmen | Tafel (Bestand), Git-Anleitung Teil 2, Team-Liste |
 | 50–75 | **Anforderungen** | User-Story-Schema an die Tafel: **Als … möchte ich … damit …**. Gemeinsam **eine** Story für ein Beispiel-Gadget formulieren und zwei Akzeptanzkriterien dazu, „schnell" durch „innerhalb von 1 s" ersetzen. Muss/Soll/Kann erklären. Mermaid-Block einmal live auf GitHub zeigen. Dann Teamarbeit, zirkulieren und **jedes Team einmal anschauen**: prüfen, ob die Stories Verhalten beschreiben und nicht Bauteile. | `ANFORDERUNGEN.md` im Team-Repo: Gadget-Satz, Skizze, 3–5 Stories mit Priorität und Kriterien | Buchseite Abschnitt 4, Beispiel-Repo |
 | 75–85 | **Kanban** | Vier Spalten an der Tafel, eine Muss-Story eines Teams gemeinsam in drei Karten zerlegen („LED anschließen", „Sensorwert ausgeben", „Schwellwert finden"). WIP-Limit und Stand-up ansagen — das Stand-up beginnt ab Woche 3 jede Stunde. Karten schreiben lassen, Sprint-1-Spalte füllen. Am Ende: Foto ins Repo. | Board aufbauen, Karten schreiben, Sprint 1 auswählen, Foto hochladen | Haftnotizen, Stifte, Plakate |
-| 85–95 | **Journalauftrag 2 & Ausblick** | Vorlage am Beamer zeigen, `p1/woche-02.md` anlegen lassen, Commit-Nachricht vorgeben. Letzte 2 min: Ausblick Woche 3 (Funktionen, Listen, Board in Betrieb nehmen), Hausaufgabe nennen. | Eintrag schreiben, committen | Journalauftrag 2 |
+| 85–95 | **Journalauftrag 2 & Ausblick** | Vorlage am Beamer zeigen, `p1/woche-JJJJMMTT.md` anlegen lassen, Commit-Nachricht vorgeben. Letzte 2 min: Ausblick Woche 3 (Funktionen, Listen, Board in Betrieb nehmen), Hausaufgabe nennen. | Eintrag schreiben, committen | Journalauftrag 2 |
 
 ## Differenzierung
 
@@ -91,14 +91,14 @@ Das ist ab jetzt Routine (siehe [Woche 1]({{% relref "lehrkraefte/verlaufsplaene
 ## Hausaufgabe
 
 - `ANFORDERUNGEN.md` im Team fertigstellen, Kanban-Board mit Karten für Sprint 1 füllen.
-- Journalauftrag 2 committen (`p1/woche-02.md`), falls in der Stunde nicht fertig geworden.
+- Journalauftrag 2 committen (`p1/woche-JJJJMMTT.md`), falls in der Stunde nicht fertig geworden.
 - Wer Hardware zu Hause hat: [MicroPython-Boards]({{% relref "werkzeuge/micropython-boards" %}}) lesen und das Board mit Thonny verbinden. Ohne Hardware: [Wokwi]({{% relref "werkzeuge/wokwi-simulator" %}}) oder [python.microbit.org](https://python.microbit.org/) öffnen.
 
 ## Nachweis und Fortschrittskontrolle
 
 Diese Woche gibt es **zwei** Nachweise:
 
-1. **Persönlich:** der Commit an `p1/woche-02.md` im Lernjournal — wie gewohnt über die Submissions-Seite prüfbar.
+1. **Persönlich:** der Commit an `p1/woche-JJJJMMTT.md` im Lernjournal — wie gewohnt über die Submissions-Seite prüfbar.
 2. **Im Team:** `ANFORDERUNGEN.md` und das Board-Foto im Team-Repository. Trage die Repo-URLs in deine Team-Liste ein und sieh vor Woche 3 einmal in jedes Repo.
 
 Fehlt bei einem Team `ANFORDERUNGEN.md`, fängt dieses Team Woche 3 damit an, statt mit dem Board. Ohne Anforderungen gibt es in Woche 4 nichts, woran das Review messen könnte, ob etwas fertig ist.

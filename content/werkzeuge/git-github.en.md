@@ -35,7 +35,7 @@ Your repository is named after the pattern `<class>-lernjournal-<username>`. **D
 2. Repository name: `lernjournal`. Visibility: **Private**.
 3. Tick **Add a README file**. Then **Create repository**.
 4. Add your teacher as a reader: **Settings → Collaborators → Add people**, enter the teacher's GitHub username.
-5. Create the folder structure: **Add file → Create new file**, type `p1/woche-01.md` as the file name (the slash creates the folder), paste the content of the [template]({{% relref "projekte/lernjournal" %}}), **Commit changes**.
+5. Create the folder structure: **Add file → Create new file**, type `p1/woche-YYYYMMDD.md` with today's date as the file name, e.g. `p1/woche-20260914.md` (the slash creates the folder), paste the content of the [template]({{% relref "projekte/lernjournal" %}}), **Commit changes**.
 {{% /tab %}}
 {{< /tabs >}}
 
@@ -51,14 +51,14 @@ That is the whole cycle: **edit → preview → commit**. Every commit is a poin
 
 ### Create a new file
 
-**Add file → Create new file**. Put a folder with a slash into the file name: `p1/woche-02.md`.
+**Add file → Create new file**. Put a folder with a slash into the file name: `p1/woche-20260921.md`.
 
 ### Upload an image
 
 1. **Add file → Upload files**.
-2. Drag the screenshot in. Name it sensibly first, e.g. `p1-w01-switch.png`.
+2. Drag the screenshot in. Name it sensibly first: project, date, what it shows, e.g. `p1-20260914-switch.png`.
 3. At the bottom **Commit changes**. The image is now in the repository (put it into the `images/` folder by navigating into that folder first).
-4. Embed it in the journal entry: `![My switch](../images/p1-w01-switch.png)`
+4. Embed it in the journal entry: `![My switch](../images/p1-20260914-switch.png)`
 
 {{% notice style="info" title="Taking a screenshot" %}}
 Windows: **Win+Shift+S** · macOS: **Cmd+Shift+4** · Linux (GNOME): **Print** key. The image lands in the clipboard or in the Pictures folder.

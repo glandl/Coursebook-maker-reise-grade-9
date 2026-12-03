@@ -61,7 +61,7 @@ GitHub Classroom was retired on 28 August 2026. The free successor is **[Classro
 | 55–70 | **GitHub account & repo** | Walk through account creation step by step on the projector. Collect usernames (form/list), upload them as roster, then show the onboarding and assignment links. Those who finish help their neighbour. Catch confirmation code problems immediately (spam folder, second address). | Create account, report username, sign in at classroom50.org, accept assignment, bookmark repo link | Git guide parts 1+2, roster |
 | 70–75 | **Markdown intro** | On the projector: open README in the web editor, show `#`, `-`, `**bold**`, image syntax, Preview tab. No more than these four things. | Watch, open the cheat sheet | Markdown cheat sheet |
 | 75–80 | **First commit** | Have README filled in with name and class, dictate the commit message. Show on the Classroom 50 submissions page (after reload) that pushes arrive. | Edit README, preview, commit | Git guide part 3 |
-| 80–93 | **Journal task 1** | Open `p1/woche-01.md` (from the template) or create it. Let them write; gadget ideas are part of the entry. Screenshot upload as a bonus, otherwise homework. | Write entry, commit | Journal task 1 |
+| 80–93 | **Journal task 1** | Have them create `p1/woche-YYYYMMDD.md` with today's date (write the date on the board). Let them write; gadget ideas are part of the entry. Screenshot upload as a bonus, otherwise homework. | Write entry, commit | Journal task 1 |
 | 93–95 | **Outlook** | Next week: team and board choice, requirements for the gadget, Kanban. Name the homework. | | |
 
 ## Differentiation
@@ -86,4 +86,4 @@ Finish journal task 1 and commit it (screenshot in `images/`). Try `trafficlight
 
 ## Evidence and progress check
 
-The commit to `p1/woche-01.md` is the evidence for this week. On the assignment's submissions page in Classroom 50 (or in the organisation under *Repositories*) you can see in two minutes before the next lesson who has pushed and who has not. The page only refreshes on reload. From now on this is the weekly routine: **skim the commit list once before every lesson.**
+The commit to `p1/woche-YYYYMMDD.md` (today's date) is the evidence for this week. On the assignment's submissions page in Classroom 50 (or in the organisation under *Repositories*) you can see in two minutes before the next lesson who has pushed and who has not. The page only refreshes on reload. From now on this is the weekly routine: **skim the commit list once before every lesson.** Students who were absent still create an entry that only says "Nicht anwesend.", without a reason (agreed with the class, see [learning journal]({{% relref "projekte/lernjournal" %}}#if-you-were-absent)). That commit counts as an entry too.

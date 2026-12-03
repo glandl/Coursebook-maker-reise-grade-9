@@ -222,11 +222,12 @@ Wo das Board lebt, entscheidet ihr: **Papier/Haftnotizen** (Foto am Stundenende 
 
 ## 6. Journalauftrag 2 (10 min)
 
-Lege in **deinem** Lernjournal `p1/woche-02.md` an und verlinke es in der `README.md`.
+Lege in **deinem** Lernjournal `p1/woche-JJJJMMTT.md` mit dem Datum von heute an und verlinke es in der `README.md`.
 
 {{% notice style="primary" title="Journalauftrag 2 · Team und Plan" icon="book" %}}
 ```markdown
-# P1 · Woche 2 · <Datum>
+# P1 · <Datum> · Team, Anforderungen, Kanban
+Buchseite: [Woche 2 · Team, Anforderungen, Kanban]({{% ref "projekte/p1-code-gadget/woche-02-anforderungen" %}})
 
 ## Team und Gadget
 Mit wem bist du im Team? Was baut ihr (ein Satz)?
@@ -245,7 +246,7 @@ Link zu ANFORDERUNGEN.md im Team-Repository.
 ```
 {{% /notice %}}
 
-Commit-Nachricht: `P1 Woche 2: Team, Plan, Python`.
+Commit-Nachricht: `P1 <Datum>: Team, Plan, Python`.
 
 ## Quiz
 

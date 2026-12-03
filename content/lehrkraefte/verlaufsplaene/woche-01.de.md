@@ -61,7 +61,7 @@ GitHub Classroom wurde am 28. 8. 2026 eingestellt. Der freie Nachfolger ist **[C
 | 55–70 | **GitHub-Konto & Repo** | Kontoanlage Schritt für Schritt am Beamer mitmachen. Benutzernamen einsammeln (Formular/Liste), als Roster hochladen, dann Onboarding- und Aufgaben-Link zeigen. Wer fertig ist, hilft der Nachbarin. Bestätigungscode-Probleme sofort auffangen (Spam-Ordner, zweite Adresse). | Konto anlegen, Benutzernamen melden, bei classroom50.org anmelden, Assignment annehmen, Repo-Link als Lesezeichen | Git-Anleitung Teil 1+2, Roster |
 | 70–75 | **Markdown-Intro** | Am Beamer: README im Web-Editor öffnen, `#`, `-`, `**fett**`, Bild-Syntax zeigen, Reiter Preview. Nicht mehr als diese vier Dinge. | Mitschauen, Spickzettel öffnen | Markdown-Spickzettel |
 | 75–80 | **Erster Commit** | README mit Name und Klasse ausfüllen lassen, Commit-Nachricht vorgeben. Auf der Submissions-Seite von Classroom 50 (nach Reload) zeigen, dass die Pushes ankommen. | README bearbeiten, Preview, Commit | Git-Anleitung Teil 3 |
-| 80–93 | **Journalauftrag 1** | `p1/woche-01.md` öffnen (aus der Vorlage) bzw. anlegen. Schreiben lassen; Gadget-Ideen sind Teil des Eintrags. Screenshot-Upload als Bonus, sonst Hausaufgabe. | Eintrag schreiben, committen | Journalauftrag 1 |
+| 80–93 | **Journalauftrag 1** | `p1/woche-JJJJMMTT.md` mit dem heutigen Datum anlegen lassen (Datum an die Tafel schreiben). Schreiben lassen; Gadget-Ideen sind Teil des Eintrags. Screenshot-Upload als Bonus, sonst Hausaufgabe. | Eintrag schreiben, committen | Journalauftrag 1 |
 | 93–95 | **Ausblick** | Nächste Woche: Team- und Board-Wahl, Anforderungen ans Gadget, Kanban. Hausaufgabe nennen. | | |
 
 ## Differenzierung
@@ -86,4 +86,4 @@ Journalauftrag 1 fertigstellen und committen (Screenshot in `images/`). `ampel.p
 
 ## Nachweis und Fortschrittskontrolle
 
-Der Commit an `p1/woche-01.md` ist der Nachweis für diese Woche. Auf der Submissions-Seite des Assignments in Classroom 50 (oder in der Organisation unter *Repositories*) siehst du vor der nächsten Stunde in zwei Minuten, wer gepusht hat und wer nicht. Die Seite aktualisiert sich nur beim Neuladen. Das ist ab jetzt die wöchentliche Routine: **vor jeder Stunde einmal die Commit-Liste durchsehen.**
+Der Commit an `p1/woche-JJJJMMTT.md` (heutiges Datum) ist der Nachweis für diese Woche. Auf der Submissions-Seite des Assignments in Classroom 50 (oder in der Organisation unter *Repositories*) siehst du vor der nächsten Stunde in zwei Minuten, wer gepusht hat und wer nicht. Die Seite aktualisiert sich nur beim Neuladen. Das ist ab jetzt die wöchentliche Routine: **vor jeder Stunde einmal die Commit-Liste durchsehen.** Wer gefehlt hat, legt trotzdem einen Eintrag an, der nur „Nicht anwesend.“ enthält, ohne Grund (vereinbart mit der Klasse, siehe [Lernjournal]({{% relref "projekte/lernjournal" %}}#wenn-du-nicht-da-warst)). Auch dieser Commit zählt als Eintrag.

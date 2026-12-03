@@ -334,7 +334,8 @@ Lade euren Board-Code ins Team-Repository hoch (**Add file → Upload files**), 
 
 {{% notice style="primary" title="Journalauftrag 3 · Erstes Lebenszeichen" icon="book" %}}
 ```markdown
-# P1 · Woche 3 · <Datum>
+# P1 · <Datum> · Funktionen, Listen, erstes Board
+Buchseite: [Woche 3 · Funktionen, Listen, erstes Board]({{% ref "projekte/p1-code-gadget/woche-03-board" %}})
 
 ## Aufbau
 Foto von eurem Board mit LED und Taste (oder Screenshot aus dem Simulator).
@@ -350,7 +351,7 @@ Was hat nicht auf Anhieb funktioniert, und wie habt ihr es gelöst?
 ```
 {{% /notice %}}
 
-Commit-Nachricht: `P1 Woche 3: Board läuft`.
+Commit-Nachricht: `P1 <Datum>: Board läuft`.
 
 ## Quiz
 

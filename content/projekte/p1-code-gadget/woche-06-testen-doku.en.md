@@ -198,7 +198,8 @@ Record a **phone video** (30 s) of the working demo today. If a cable gives up o
 
 {{% notice style="primary" title="Journal task 6 · Bugs and role" icon="book" %}}
 ```markdown
-# P1 · Week 6 · <date>
+# P1 · <date> · Testing, Code Review, Presentation
+Book page: [Week 6 · Testing, Code Review, Presentation]({{% ref "projekte/p1-code-gadget/woche-06-testen-doku" %}})
 
 ## A bug we found
 How was it noticed (test, test report, code review, chance)?
@@ -213,7 +214,7 @@ What is your contribution to the gadget? Link a commit or a file.
 ```
 {{% /notice %}}
 
-Commit message: `P1 week 6: tests and review`.
+Commit message: `P1 <date>: tests and review`.
 
 ## Quiz
 

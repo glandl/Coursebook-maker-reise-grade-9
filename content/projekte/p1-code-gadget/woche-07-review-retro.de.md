@@ -59,10 +59,11 @@ Denkanstöße, falls euch nichts einfällt: Kanban-Board aktuell gehalten? Aufga
 Abgabe heißt: **der letzte Commit ist drin**. Es wird nichts eingesammelt (siehe [Lernjournal]({{% relref "projekte/lernjournal" %}})).
 
 {{% notice style="primary" title="Journalauftrag 7 · Projektrückblick P1" icon="book" %}}
-Datei `p1/woche-07.md`:
+Datei `p1/woche-JJJJMMTT.md` mit dem Datum von heute:
 
 ```markdown
-# P1 · Woche 7 · Projektrückblick · <Datum>
+# P1 · <Datum> · Projektrückblick
+Buchseite: [Woche 7 · Review und Retrospektive]({{% ref "projekte/p1-code-gadget/woche-07-review-retro" %}})
 
 ## Unser Gadget
 Ein Satz, ein Foto, Link zum Team-Repository.
@@ -91,13 +92,13 @@ und was du davon hältst.
 
 **Checkliste vor dem letzten Commit:**
 
-- [ ] `p1/woche-01.md` bis `p1/woche-07.md` sind da.
-- [ ] Journalaufträge 1–7 sind beantwortet (Überschriften aus den Vorlagen).
+- [ ] Zu jeder der 7 Doppelstunden gibt es einen Eintrag `p1/woche-JJJJMMTT.md`.
+- [ ] Journalaufträge 1–7 sind beantwortet (Überschriften aus den Vorlagen), außer in Stunden, in denen du nicht da warst. Dort steht „Nicht anwesend.“
 - [ ] Bilder liegen in `images/` und werden angezeigt (Vorschau prüfen).
 - [ ] `README.md` verlinkt alle P1-Einträge.
 - [ ] Keine Passwörter, keine Fotos von Personen ohne Zustimmung.
 
-Commit-Nachricht: `P1 Woche 7: Projektrückblick, Abgabe P1`.
+Commit-Nachricht: `P1 <Datum>: Projektrückblick, Abgabe P1`.
 
 ## 5. Abschlussquiz P1 (5 min)
 

@@ -11,8 +11,9 @@ The learning journal accompanies you through the whole year. It is your memory, 
 lernjournal/
 ├── README.md              ← name, class, links to your entries
 ├── p1/
-│   ├── woche-01.md        ← one entry per week
-│   ├── woche-02.md
+│   ├── woche-20260914.md  ← one entry per double lesson, named after its date
+│   ├── woche-20260921.md
+│   ├── erweiterung-gehaeuse.md ← topic file, grows over several lessons
 │   └── …
 ├── p2/ … p5/
 ├── selbstlernen/
@@ -21,6 +22,29 @@ lernjournal/
 ```
 
 How to create the repository and edit files in the browser is explained under [Git & GitHub]({{% relref "werkzeuge/git-github" %}}). The syntax is on the [Markdown cheat sheet]({{% relref "werkzeuge/markdown" %}}).
+
+## File names
+
+An entry is named after the **date of the double lesson**, not after a week number. The date is on the board, nobody has to count weeks, and the files sort themselves correctly.
+
+| What | Name | Example |
+|------|------|---------|
+| Entry for a double lesson | `p<project>/woche-YYYYMMDD.md` | `p2/woche-20270119.md` |
+| Topic file (learning path, extension) | name of the topic | `selbstlernen/datenstrukturen.md`, `p1/erweiterung-gehaeuse.md` |
+| Image | `images/p<project>-YYYYMMDD-<what>.<ext>` | `images/p2-20270119-ampel.jpg` |
+| Commit message | `P<project> YYYY-MM-DD: <what>` | `P2 2027-01-19: entry and photo` |
+
+- It is **always the date of the double lesson**, even if you finish the entry at home. Anything you add in the same week goes into **the same file**.
+- The **first line** of an entry gives the project, the date and the topic of the book page; the **second line** links the book page. That way it's clear at once which week of the book the entry belongs to:
+
+```markdown
+# P2 · 2027-01-19 · Soldering
+Book page: [Week 3 · Soldering](https://…)
+```
+
+{{% notice style="note" title="Older entries" %}}
+Do you already have files like `p1/woche-01.md` from P1? They stay as they are. New entries get the date.
+{{% /notice %}}
 
 ## What goes in
 
@@ -31,10 +55,11 @@ How to create the repository and edit files in the browser is explained under [G
 
 ## Template for a weekly entry
 
-File `p1/woche-02.md`:
+File `p1/woche-20260921.md` (double lesson on 21 September 2026):
 
 ```markdown
-# P1 · Week 2 · 2026-09-21
+# P1 · 2026-09-21 · Team, Requirements, Kanban
+Book page: [Week 2 · Team, Requirements, Kanban]({{% ref "projekte/p1-code-gadget/woche-02-anforderungen" %}})
 
 ## Done
 - …
@@ -49,15 +74,31 @@ File `p1/woche-02.md`:
 - …
 
 ## Evidence
-![Screenshot switch.py](../images/p1-w02-switch.png)
+![Screenshot switch.py](../images/p1-20260921-switch.png)
 
 ## Sources
 - [Thonny guide](…) – helped me find the stop button
 ```
 
+## If you were absent
+
+You also create an entry for a double lesson you **missed**, with the date and book page as always. It doesn't need more than this sentence:
+
+```markdown
+# P2 · 2027-01-19 · Soldering
+Book page: [Week 3 · Soldering](https://…)
+
+Nicht anwesend.
+```
+
+- **Don't give a reason.** Why you were absent is nobody's business in the journal. The excuse goes through the school as usual.
+- Commit message `P2 2027-01-19: nicht anwesend`, by the end of the week, like any other entry.
+- You **don't** have to catch up on that lesson's journal task. If you write something about it anyway, it goes into the same file.
+- If the lesson is cancelled **for the whole class** (school event, holidays, no lesson), there is **no** entry: there is exactly one entry for each double lesson that took place.
+
 ## Rules
 
-1. **Commit by the end of every school week at the latest.** The commit message says what you changed, e.g. `P1 week 2: entry and screenshot`.
+1. **Commit by the end of every school week at the latest.** The commit message says what you changed, e.g. `P1 2026-09-21: entry and screenshot`.
 2. **Short and honest beats long and pretty.** Three sentences per section are enough.
 3. **Evidence goes into the `images/` folder**, not linked from external services.
 4. **No other people's data:** no photos of classmates without consent, no passwords, no private addresses. The repository is private, but still.

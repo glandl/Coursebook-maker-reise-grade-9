@@ -336,7 +336,8 @@ Upload your board code to the team repository (**Add file → Upload files**), f
 
 {{% notice style="primary" title="Journal task 3 · First sign of life" icon="book" %}}
 ```markdown
-# P1 · Week 3 · <date>
+# P1 · <date> · Functions, Lists, First Board
+Book page: [Week 3 · Functions, Lists, First Board]({{% ref "projekte/p1-code-gadget/woche-03-board" %}})
 
 ## Setup
 Photo of your board with LED and button (or a screenshot from the simulator).
@@ -352,7 +353,7 @@ What did not work straight away, and how did you solve it?
 ```
 {{% /notice %}}
 
-Commit message: `P1 week 3: board is running`.
+Commit message: `P1 <date>: board is running`.
 
 ## Quiz
 

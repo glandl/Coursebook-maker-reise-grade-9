@@ -174,18 +174,19 @@ Bearbeite die `README.md` im Browser (Stift-Symbol), so dass sie so aussieht, mi
 Klasse: <Klasse> · Schuljahr 2026/27 · Maker-Reise
 
 ## Einträge
-- [P1 Woche 1](p1/woche-01.md)
+- [P1 · <Datum> · Kickoff](p1/woche-JJJJMMTT.md)
 ```
 
 Reiter **Preview** anschauen, dann **Commit changes** mit der Nachricht `README: Name und Klasse`. Dein erster Commit.
 
 ## 5. Journalauftrag 1 (15 min)
 
-Lege im Repository die Datei `p1/woche-01.md` an (**Add file → Create new file**, der Schrägstrich erzeugt den Ordner) und schreib deinen ersten Eintrag:
+Lege im Repository die Datei `p1/woche-JJJJMMTT.md` an, mit dem Datum von heute (z. B. `p1/woche-20260914.md`, siehe [Dateinamen]({{% relref "projekte/lernjournal" %}}#dateinamen)) (**Add file → Create new file**, der Schrägstrich erzeugt den Ordner) und schreib deinen ersten Eintrag:
 
 {{% notice style="primary" title="Journalauftrag 1 · Startpunkt" icon="book" %}}
 ```markdown
-# P1 · Woche 1 · <Datum>
+# P1 · <Datum> · Kickoff
+Buchseite: [Woche 1 · Kickoff]({{% ref "projekte/p1-code-gadget/woche-01-kickoff" %}})
 
 ## Erwartungen
 Was erwartest du dir von der Maker-Reise? Was kannst du schon
@@ -201,11 +202,11 @@ Was hat heute funktioniert, wo bist du stecken geblieben?
 
 ## Beleg
 Screenshot von schalter.py: in den Ordner images/ hochladen und
-hier einbinden: ![schalter.py](../images/p1-w01-schalter.png)
+hier einbinden: ![schalter.py](../images/p1-JJJJMMTT-schalter.png)
 ```
 {{% /notice %}}
 
-Commit-Nachricht: `P1 Woche 1: erster Eintrag`. Wenn der Screenshot-Upload heute nicht mehr klappt, holst du ihn bis nächste Woche nach.
+Commit-Nachricht: `P1 <Datum>: erster Eintrag`. Wenn der Screenshot-Upload heute nicht mehr klappt, holst du ihn bis nächste Woche nach.
 
 Falls du Inspiration für die Gadget-Ideen brauchst: Das kann ein micro:bit.
 

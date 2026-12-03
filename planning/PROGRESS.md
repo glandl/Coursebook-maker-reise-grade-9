@@ -4,6 +4,22 @@ Companion to `PLAN.md`. `PLAN.md` holds the settled design; this file tracks wha
 
 ---
 
+## 2026-12-03 · Lernjournal: date-based file names
+
+**Why:** students were unsure which week number they were in. Decided in a short grilling round (teacher):
+
+- A journal entry is named after the **date of the double lesson**: `p<N>/woche-JJJJMMTT.md` (German `woche-` prefix, project folders stay). Homework in the same week goes into the same file.
+- **Topic files** (learning paths, extensions) keep their topic names.
+- First line of an entry: `# P<N> · <Datum> · <Thema der Buchseite>`, second line: `Buchseite: [<Titel>](<Link>)`.
+- Images `images/p<N>-JJJJMMTT-<was>.<ext>`, commit messages `P<N> JJJJ-MM-TT: <was>`.
+- Existing `p1/woche-01.md` … `woche-07.md` files in student repos **stay as they are**.
+- **Absent students still write an entry** (agreed between teacher and class): date + book page + only "Nicht anwesend.", no reason (health data), same deadline, commit `P<N> JJJJ-MM-TT: nicht anwesend`. The missed journal task needn't be caught up. A lesson cancelled for the whole class gets no entry. Added to the Lernjournal page ("Wenn du nicht da warst"), the P1 week-7 checklist and the teacher routine in plan week 1.
+- The template repo `lernjournal-vorlage` loses its pre-made week files and gets the rule in its README. The teacher changes it; the text is in `planning/lernjournal-vorlage-README.md`.
+
+**Changed (DE + EN, 24 files):** Lernjournal page (new section "Dateinamen" / "File names"), Git & GitHub, Markdown cheat sheet, all journal tasks, commit messages and image names in P1 weeks 1–7, teacher plans weeks 1–2. The journal headers in the week pages link their own page with Hugo's `ref` shortcode (absolute URL, works inside the code block). New glossary terms **Journal-Eintrag** and **Themendatei**. `hugo --gc` clean, no old `woche-NN` names left except the "older entries" note.
+
+---
+
 ## 2026-12-03 · Gehäuse extension and P2 Raumklima groundwork
 
 **Goal:** the first teams have finished P1. Grilling session on a follow-up topic (a case designed in Onshape), which turned into a re-plan of P2. All decisions are in `PLAN.md` ("Gehäuse and the P2 Messknoten"), `adr/0002`, `adr/0003`; new terms **Gehäuse** and **Messknoten** in `CONTEXT.md`.

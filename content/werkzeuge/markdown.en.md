@@ -42,7 +42,7 @@ print(state)
 ## A complete example
 
 ```markdown
-# P1 · Week 1 · 2026-09-14
+# P1 · 2026-09-14 · Kickoff
 
 ## Done
 - Started Thonny, wrote `hello.py` and `switch.py`
@@ -55,7 +55,7 @@ print(state)
 - `while True` ran forever until I found the stop button
 
 ## Evidence
-![My switch](../images/p1-w01-switch.png)
+![My switch](../images/p1-20260914-switch.png)
 ```
 
 {{% notice style="tip" title="Preview" %}}

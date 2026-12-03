@@ -30,6 +30,16 @@ _Avoid_: requirement, feature, task (a task is a Kanban card, not a story)
 One task on a team's Kanban board, small enough for about one lesson hour. A User Story is broken down into several Karten; the team itself decides who takes a Karte and when.
 _Avoid_: ticket, issue, step
 
+### Lernjournal
+
+**Journal-Eintrag** (journal entry):
+One student's Markdown file about one double lesson, named after the lesson's date: `p<Projekt>/woche-JJJJMMTT.md`. Its first line gives project, date and the topic of the book page, its second line links the book page. Work added later in the same week goes into the same file. There is exactly one per double lesson that took place, also for a student who was absent: then it only says "Nicht anwesend.", never a reason. A lesson cancelled for the whole class gets no entry.
+_Avoid_: week file, `woche-NN` (the old week-number names, kept only in existing P1 files)
+
+**Themendatei** (topic file):
+A journal file named after a topic instead of a date, because it grows over several lessons: a Selbstlern-Lernpfad (`selbstlernen/datenstrukturen.md`) or an extension (`p1/erweiterung-gehaeuse.md`).
+_Avoid_: special entry
+
 ### Individual instructions
 
 **Baustein** (building block):

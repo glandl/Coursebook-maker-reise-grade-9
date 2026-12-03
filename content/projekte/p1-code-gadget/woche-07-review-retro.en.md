@@ -61,10 +61,11 @@ German video on the Start, Stop, Continue format:
 Submission means: **the last commit is in**. Nothing is collected (see [Learning Journal]({{% relref "projekte/lernjournal" %}})).
 
 {{% notice style="primary" title="Journal task 7 · Project review P1" icon="book" %}}
-File `p1/woche-07.md`:
+File `p1/woche-YYYYMMDD.md` with today's date:
 
 ```markdown
-# P1 · Week 7 · Project review · <date>
+# P1 · <date> · Project review
+Book page: [Week 7 · Review and Retrospective]({{% ref "projekte/p1-code-gadget/woche-07-review-retro" %}})
 
 ## Our gadget
 One sentence, one photo, link to the team repository.
@@ -93,13 +94,13 @@ and what you think of it.
 
 **Checklist before the last commit:**
 
-- [ ] `p1/woche-01.md` to `p1/woche-07.md` exist.
-- [ ] Journal tasks 1–7 are answered (headings from the templates).
+- [ ] There is an entry `p1/woche-YYYYMMDD.md` for each of the 7 double lessons.
+- [ ] Journal tasks 1–7 are answered (headings from the templates), except for lessons you missed. Those entries say "Nicht anwesend."
 - [ ] Images are in `images/` and are displayed (check the preview).
 - [ ] `README.md` links all P1 entries.
 - [ ] No passwords, no photos of people without their consent.
 
-Commit message: `P1 week 7: project review, P1 submitted`.
+Commit message: `P1 <date>: project review, P1 submitted`.
 
 ## 5. Final quiz P1 (5 min)
 

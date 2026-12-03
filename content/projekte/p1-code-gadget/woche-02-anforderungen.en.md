@@ -226,11 +226,12 @@ German video on Kanban:
 
 ## 6. Journal task 2 (10 min)
 
-Create `p1/woche-02.md` in **your** learning journal and link it in the `README.md`.
+Create `p1/woche-YYYYMMDD.md` with today's date in **your** learning journal and link it in the `README.md`.
 
 {{% notice style="primary" title="Journal task 2 · Team and plan" icon="book" %}}
 ```markdown
-# P1 · Week 2 · <date>
+# P1 · <date> · Team, Requirements, Kanban
+Book page: [Week 2 · Team, Requirements, Kanban]({{% ref "projekte/p1-code-gadget/woche-02-anforderungen" %}})
 
 ## Team and gadget
 Who is in your team? What are you building (one sentence)?
@@ -249,7 +250,7 @@ Link to REQUIREMENTS.md in the team repository.
 ```
 {{% /notice %}}
 
-Commit message: `P1 week 2: team, plan, Python`.
+Commit message: `P1 <date>: team, plan, Python`.
 
 ## Quiz
 

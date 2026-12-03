@@ -35,7 +35,7 @@ Dein Repository heißt nach dem Muster `<klasse>-lernjournal-<benutzername>`. **
 2. Repository name: `lernjournal`. Sichtbarkeit: **Private**.
 3. Haken bei **Add a README file**. Dann **Create repository**.
 4. Lehrkraft als Mitleserin eintragen: **Settings → Collaborators → Add people**, GitHub-Benutzernamen der Lehrkraft eingeben.
-5. Ordnerstruktur anlegen: **Add file → Create new file**, als Dateiname `p1/woche-01.md` eintippen (der Schrägstrich erzeugt den Ordner), Inhalt aus der [Vorlage]({{% relref "projekte/lernjournal" %}}) einfügen, **Commit changes**.
+5. Ordnerstruktur anlegen: **Add file → Create new file**, als Dateiname `p1/woche-JJJJMMTT.md` mit dem heutigen Datum eintippen, z. B. `p1/woche-20260914.md` (der Schrägstrich erzeugt den Ordner), Inhalt aus der [Vorlage]({{% relref "projekte/lernjournal" %}}) einfügen, **Commit changes**.
 {{% /tab %}}
 {{< /tabs >}}
 
@@ -51,14 +51,14 @@ Das ist der ganze Kreislauf: **bearbeiten → Vorschau → committen**. Jeder Co
 
 ### Neue Datei anlegen
 
-**Add file → Create new file**. Im Dateinamen einen Ordner mit Schrägstrich angeben: `p1/woche-02.md`.
+**Add file → Create new file**. Im Dateinamen einen Ordner mit Schrägstrich angeben: `p1/woche-20260921.md`.
 
 ### Bild hochladen
 
 1. **Add file → Upload files**.
-2. Screenshot hineinziehen. Vorher sinnvoll benennen, z. B. `p1-w01-schalter.png`.
+2. Screenshot hineinziehen. Vorher sinnvoll benennen: Projekt, Datum, was drauf ist, z. B. `p1-20260914-schalter.png`.
 3. Ganz unten **Commit changes**. Das Bild liegt jetzt im Repository (lege es in den Ordner `images/`, indem du zuerst in den Ordner wechselst).
-4. Im Journal-Eintrag einbinden: `![Mein Schalter](../images/p1-w01-schalter.png)`
+4. Im Journal-Eintrag einbinden: `![Mein Schalter](../images/p1-20260914-schalter.png)`
 
 {{% notice style="info" title="Screenshot machen" %}}
 Windows: **Win+Shift+S** · macOS: **Cmd+Shift+4** · Linux (GNOME): **Druck**-Taste. Das Bild landet in der Zwischenablage oder im Bilder-Ordner.

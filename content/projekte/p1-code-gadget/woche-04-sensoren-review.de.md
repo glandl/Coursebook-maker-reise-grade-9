@@ -300,7 +300,8 @@ Das **Sprint-Review** ist eine Zwischenpräsentation: Ihr zeigt, was **läuft**,
 
 {{% notice style="primary" title="Journalauftrag 4 · Modell und Review" icon="book" %}}
 ```markdown
-# P1 · Woche 4 · <Datum>
+# P1 · <Datum> · Sensoren, Zustandsdiagramm, Sprint-Review
+Buchseite: [Woche 4 · Sensoren, Zustandsdiagramm, Sprint-Review]({{% ref "projekte/p1-code-gadget/woche-04-sensoren-review" %}})
 
 ## Unser Modell
 Zustandsdiagramm eures Gadgets (Foto oder Mermaid-Block).
@@ -316,7 +317,7 @@ und was ihr in Sprint 2 deshalb ändert.
 ```
 {{% /notice %}}
 
-Commit-Nachricht: `P1 Woche 4: Zustandsdiagramm und Review`.
+Commit-Nachricht: `P1 <Datum>: Zustandsdiagramm und Review`.
 
 ## Quiz
 

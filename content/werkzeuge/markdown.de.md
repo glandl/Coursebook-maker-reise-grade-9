@@ -42,7 +42,7 @@ print(zustand)
 ## Ein vollständiges Beispiel
 
 ```markdown
-# P1 · Woche 1 · 2026-09-14
+# P1 · 2026-09-14 · Kickoff
 
 ## Gemacht
 - Thonny gestartet, `hallo.py` und `schalter.py` geschrieben
@@ -55,7 +55,7 @@ print(zustand)
 - `while True` lief endlos, bis ich den Stopp-Button gefunden habe
 
 ## Belege
-![Mein Schalter](../images/p1-w01-schalter.png)
+![Mein Schalter](../images/p1-20260914-schalter.png)
 ```
 
 {{% notice style="tip" title="Vorschau" %}}

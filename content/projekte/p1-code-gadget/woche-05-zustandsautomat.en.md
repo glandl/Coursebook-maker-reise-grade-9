@@ -270,7 +270,8 @@ Put new insights as cards on the Kanban board.
 
 {{% notice style="primary" title="Journal task 5 · Measurement report" icon="book" %}}
 ```markdown
-# P1 · Week 5 · <date>
+# P1 · <date> · State Machine and Experiment
+Book page: [Week 5 · State Machine and Experiment]({{% ref "projekte/p1-code-gadget/woche-05-zustandsautomat" %}})
 
 ## Hypothesis
 What did you expect before the experiment?
@@ -288,7 +289,7 @@ and the matching part of the state diagram.
 ```
 {{% /notice %}}
 
-Commit message: `P1 week 5: state machine and experiment`.
+Commit message: `P1 <date>: state machine and experiment`.
 
 ## Quiz
 

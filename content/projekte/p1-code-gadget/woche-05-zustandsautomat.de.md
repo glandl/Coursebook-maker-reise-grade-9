@@ -268,7 +268,8 @@ Neue Erkenntnisse als Karten auf das Kanban-Board.
 
 {{% notice style="primary" title="Journalauftrag 5 · Messprotokoll" icon="book" %}}
 ```markdown
-# P1 · Woche 5 · <Datum>
+# P1 · <Datum> · Zustandsautomat und Experiment
+Buchseite: [Woche 5 · Zustandsautomat und Experiment]({{% ref "projekte/p1-code-gadget/woche-05-zustandsautomat" %}})
 
 ## Vermutung
 Was hast du vor dem Experiment erwartet?
@@ -286,7 +287,7 @@ und der passende Teil des Zustandsdiagramms.
 ```
 {{% /notice %}}
 
-Commit-Nachricht: `P1 Woche 5: Automat und Experiment`.
+Commit-Nachricht: `P1 <Datum>: Automat und Experiment`.
 
 ## Quiz
 
