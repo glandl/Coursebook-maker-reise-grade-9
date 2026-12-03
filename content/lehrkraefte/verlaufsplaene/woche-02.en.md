@@ -17,7 +17,7 @@ This lesson has two halves: a **Python workshop** (variables, conditionals, loop
 
 ## Before the lesson: commit check
 
-This is routine from now on (see [week 1]({{% relref "lehrkraefte/verlaufsplaene/woche-01" %}})): open the assignment's submissions page in Classroom 50 (reload the page!) and check who has pushed the entry for the last lesson (`p1/woche-YYYYMMDD.md` with that lesson's date).
+This is routine from now on (see [week 1]({{% relref "lehrkraefte/verlaufsplaene/woche-01" %}})): open the assignment's submissions page in Classroom 50 (reload the page!) and check who has pushed the entry for the last lesson (`p1/week-YYYYMMDD.md` with that lesson's date).
 
 - [ ] Note who has **no commit**. This week the most common reason is not unwillingness but an **unfinished account** (confirmation email, username, roster entry).
 - [ ] Plan catch-up for those people: add them to the roster and re-upload, send the assignment link again. During the lesson an advanced student can take this over in the Python phase (see differentiation).
@@ -61,7 +61,7 @@ This is routine from now on (see [week 1]({{% relref "lehrkraefte/verlaufsplaene
 | 35–50 | **Team & board** | Show the hardware stock on the board, walk through the board table in 3 min (strengths, not pinouts), mention P2/WLAN. Let teams form, **timer set to 8 min**. Then fill in the team list on the projector. Assign anyone left over yourself, do not let it be discussed. One person per team creates the private repo `p1-gadget-<teamname>` and invites the team plus the teacher as collaborators. | Form team, choose board, create repo, accept invitations | Board (stock), Git guide part 2, team list |
 | 50–75 | **Requirements** | User story template on the board: **As … I want … so that …**. Formulate **one** story for an example gadget together plus two acceptance criteria, replacing "fast" with "within 1 s". Explain must/should/could. Show a Mermaid block live on GitHub once. Then team work: circulate and **look at every team once**, checking that the stories describe behaviour, not components. | `REQUIREMENTS.md` in the team repo: gadget sentence, sketch, 3–5 stories with priority and criteria | Book page section 4, example repo |
 | 75–85 | **Kanban** | Four columns on the board, break one must-story from a team into three cards together ("connect LED", "print sensor value", "find threshold"). Announce the WIP limit and the stand-up — the stand-up opens every lesson from week 3. Let them write cards and fill the sprint 1 column. At the end: photo into the repo. | Build the board, write cards, select sprint 1, upload photo | Sticky notes, markers, posters |
-| 85–95 | **Journal task 2 & outlook** | Show the template on the projector, have `p1/woche-YYYYMMDD.md` created, dictate the commit message. Last 2 min: outlook on week 3 (functions, lists, putting the board into operation), name the homework. | Write the entry, commit | Journal task 2 |
+| 85–95 | **Journal task 2 & outlook** | Show the template on the projector, have `p1/week-YYYYMMDD.md` created, dictate the commit message. Last 2 min: outlook on week 3 (functions, lists, putting the board into operation), name the homework. | Write the entry, commit | Journal task 2 |
 
 ## Differentiation
 
@@ -87,14 +87,14 @@ This is routine from now on (see [week 1]({{% relref "lehrkraefte/verlaufsplaene
 ## Homework
 
 - Finish `REQUIREMENTS.md` as a team, fill the Kanban board with cards for sprint 1.
-- Commit journal task 2 (`p1/woche-YYYYMMDD.md`) if it was not finished in the lesson.
+- Commit journal task 2 (`p1/week-YYYYMMDD.md`) if it was not finished in the lesson.
 - If you have hardware at home: read [MicroPython Boards]({{% relref "werkzeuge/micropython-boards" %}}) and connect the board to Thonny. Without hardware: open [Wokwi]({{% relref "werkzeuge/wokwi-simulator" %}}) or [python.microbit.org](https://python.microbit.org/).
 
 ## Evidence and progress check
 
 There are **two** pieces of evidence this week:
 
-1. **Individual:** the commit to `p1/woche-YYYYMMDD.md` in the learning journal — checkable on the submissions page as usual.
+1. **Individual:** the commit to `p1/week-YYYYMMDD.md` in the learning journal — checkable on the submissions page as usual.
 2. **Team:** `REQUIREMENTS.md` and the board photo in the team repository. Put the repo URLs into your team list and look into each repo once before week 3.
 
 If a team has no `REQUIREMENTS.md`, that team starts week 3 with it instead of with the board. Without requirements there is nothing in week 4 for the review to measure "finished" against.

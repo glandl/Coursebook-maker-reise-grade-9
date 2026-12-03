@@ -24,18 +24,18 @@ The class uses **Classroom 50**, a free tool that creates a private repository f
 1. **Report your username:** tell your teacher your GitHub username (list on the board or a form). Only then can they enable you.
 2. Open [classroom50.org](https://classroom50.org/), click **Sign in with GitHub** and allow Classroom 50 in the window (**Authorize**).
 3. Open the teacher's **classroom link** (accept the organisation invitation if asked).
-4. Open the **assignment link** `lernjournal`. The page shows your username and the name of the repository you will get.
+4. Open the **assignment link** `learning-journal`. The page shows your username and the name of the repository you will get.
 5. Click **Accept assignment**. A checklist shows the progress, it takes up to a minute.
 6. Click **Open repository** and **bookmark** the page.
 
-Your repository is named after the pattern `<class>-lernjournal-<username>`. **Do not rename it**, otherwise Classroom 50 no longer finds it. It is private: only you and your teacher see it. The folder structure and a template are already inside.
+Your repository is named after the pattern `<class>-learning-journal-<username>`. **Do not rename it**, otherwise Classroom 50 no longer finds it. It is private: only you and your teacher see it. The folder structure and a template are already inside.
 {{% /tab %}}
 {{% tab title="Create it yourself" %}}
 1. Top right **+ → New repository**.
-2. Repository name: `lernjournal`. Visibility: **Private**.
+2. Repository name: `learning-journal`. Visibility: **Private**.
 3. Tick **Add a README file**. Then **Create repository**.
 4. Add your teacher as a reader: **Settings → Collaborators → Add people**, enter the teacher's GitHub username.
-5. Create the folder structure: **Add file → Create new file**, type `p1/woche-YYYYMMDD.md` with today's date as the file name, e.g. `p1/woche-20260914.md` (the slash creates the folder), paste the content of the [template]({{% relref "projekte/lernjournal" %}}), **Commit changes**.
+5. Create the folder structure: **Add file → Create new file**, type `p1/week-YYYYMMDD.md` with today's date as the file name, e.g. `p1/week-20260914.md` (the slash creates the folder), paste the content of the [template]({{% relref "projekte/lernjournal" %}}), **Commit changes**.
 {{% /tab %}}
 {{< /tabs >}}
 
@@ -51,7 +51,7 @@ That is the whole cycle: **edit → preview → commit**. Every commit is a poin
 
 ### Create a new file
 
-**Add file → Create new file**. Put a folder with a slash into the file name: `p1/woche-20260921.md`.
+**Add file → Create new file**. Put a folder with a slash into the file name: `p1/week-20260921.md`.
 
 ### Upload an image
 

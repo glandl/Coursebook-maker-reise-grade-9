@@ -158,7 +158,7 @@ Your journal is a collection of **Markdown files in a GitHub repository**. You s
 
 ### 4a · Account and repository (15 min)
 
-Follow part 1 and part 2 of the guide [Git & GitHub]({{% relref "werkzeuge/git-github" %}}). At the end you have a repository `lernjournal` with a `README.md`.
+Follow part 1 and part 2 of the guide [Git & GitHub]({{% relref "werkzeuge/git-github" %}}). At the end you have a repository `learning-journal` with a `README.md`.
 
 ### 4b · Markdown in five minutes (5 min)
 
@@ -174,14 +174,14 @@ Edit the `README.md` in the browser (pencil icon) so that it looks like this, wi
 Class: <class> · School year 2026/27 · Maker Journey
 
 ## Entries
-- [P1 · <date> · Kickoff](p1/woche-YYYYMMDD.md)
+- [P1 · <date> · Kickoff](p1/week-YYYYMMDD.md)
 ```
 
 Check the **Preview** tab, then **Commit changes** with the message `README: name and class`. Your first commit.
 
 ## 5. Journal task 1 (15 min)
 
-In the repository create the file `p1/woche-YYYYMMDD.md` with today's date (e.g. `p1/woche-20260914.md`, see [file names]({{% relref "projekte/lernjournal" %}}#file-names)) (**Add file → Create new file**, the slash creates the folder) and write your first entry:
+In the repository create the file `p1/week-YYYYMMDD.md` with today's date (e.g. `p1/week-20260914.md`, see [file names]({{% relref "projekte/lernjournal" %}}#file-names)) (**Add file → Create new file**, the slash creates the folder) and write your first entry:
 
 {{% notice style="primary" title="Journal task 1 · Starting point" icon="book" %}}
 ```markdown

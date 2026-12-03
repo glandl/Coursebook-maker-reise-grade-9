@@ -15,7 +15,7 @@ Together, all sensor nodes form a **measuring network** across the school. They 
 ## The end product
 
 1. A **sensor node**: Pico 2 W, SCD41 and traffic light on a soldered perfboard, in a **case** you design in Onshape and print on the school's 3D printer. It hangs in a classroom and sends data.
-2. The **source code** in the team repository, structured as in P1 (`hardware.py`, `logik.py`, `main.py`, tests).
+2. The **source code** in the team repository, structured as in P1 (`hardware.py`, `logic.py`, `main.py`, tests).
 3. A diagram of the **path of the data**: from the sensor over Wi-Fi and MQTT into the database.
 4. A first **analysis** of your data and an answer to the question: airing or heating, which costs how much energy?
 5. A presentation at the review and your **learning journal entries**.

@@ -99,6 +99,7 @@ Grilling session 2026-12-03, triggered by the first teams finishing P1 early. Te
 | Hosting | **GitHub Pages** via GitHub Actions |
 | Languages | Bilingual, **German leads, English full mirror** (Hugo multilingual, language switcher) |
 | German style | Doppelpunkt: **Schüler:innen**; students addressed as „du" in instructions |
+| EN mirror wording | **English pages use English throughout** (decided 2026-12-03): phrases, example text **and identifiers** are translated: team-repo files (`logic.py`, `REQUIREMENTS.md`, `case/`), Onshape variables, journal paths (`learning-journal/`, `p<N>/week-YYYYMMDD.md`, `self-study/`, `p1/case-extension.md`) and fixed phrases such as `Absent.` German pages keep the German names (`woche-JJJJMMTT.md`, `Nicht anwesend.`). The German class works with the German template repo. |
 | Breaks | **Never planned in the book** (decided 2026-09-23). Student pages and Verlaufspläne contain no break section or row; when a break happens and how long it lasts is the teacher's decision. A double lesson is therefore planned as **95 min of content**, the rest is slack. |
 | Must-have content features | Syntax-highlighted code snippets, YouTube embeds (built-in shortcode), resource links, **tabbed code blocks per platform**, callouts, search, print/offline view |
 | Programming spine | **Python everywhere** (PC: Python; Boards: MicroPython) |

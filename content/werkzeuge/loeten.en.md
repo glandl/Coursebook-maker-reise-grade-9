@@ -41,7 +41,7 @@ Plan first, then solder. A mistake on paper costs an eraser; on the board it cos
 You solder on the **underside**, where everything is **mirrored**. Lay the plan upside down next to you while soldering, or draw the underside as a second sketch straight away.
 {{% /notice %}}
 
-Take a photo of the plan and put it in the team repository, e.g. as `gehaeuse/lochraster-plan.jpg`.
+Take a photo of the plan and put it in the team repository, e.g. as `case/perfboard-plan.jpg`.
 
 ## Part 2 · One solder joint in five steps
 

@@ -226,7 +226,7 @@ German video on Kanban:
 
 ## 6. Journal task 2 (10 min)
 
-Create `p1/woche-YYYYMMDD.md` with today's date in **your** learning journal and link it in the `README.md`.
+Create `p1/week-YYYYMMDD.md` with today's date in **your** learning journal and link it in the `README.md`.
 
 {{% notice style="primary" title="Journal task 2 · Team and plan" icon="book" %}}
 ```markdown

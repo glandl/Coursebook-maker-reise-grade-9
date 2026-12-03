@@ -8,17 +8,17 @@ The learning journal accompanies you through the whole year. It is your memory, 
 ## Repository structure
 
 ```
-lernjournal/
-├── README.md              ← name, class, links to your entries
+learning-journal/
+├── README.md               ← name, class, links to your entries
 ├── p1/
-│   ├── woche-20260914.md  ← one entry per double lesson, named after its date
-│   ├── woche-20260921.md
-│   ├── erweiterung-gehaeuse.md ← topic file, grows over several lessons
+│   ├── week-20260914.md    ← one entry per double lesson, named after its date
+│   ├── week-20260921.md
+│   ├── case-extension.md   ← topic file, grows over several lessons
 │   └── …
 ├── p2/ … p5/
-├── selbstlernen/
-│   └── datenstrukturen.md ← journal tasks from the learning paths
-└── images/                ← screenshots and photos
+├── self-study/
+│   └── data-structures.md  ← journal tasks from the learning paths
+└── images/                 ← screenshots and photos
 ```
 
 How to create the repository and edit files in the browser is explained under [Git & GitHub]({{% relref "werkzeuge/git-github" %}}). The syntax is on the [Markdown cheat sheet]({{% relref "werkzeuge/markdown" %}}).
@@ -29,9 +29,9 @@ An entry is named after the **date of the double lesson**, not after a week numb
 
 | What | Name | Example |
 |------|------|---------|
-| Entry for a double lesson | `p<project>/woche-YYYYMMDD.md` | `p2/woche-20270119.md` |
-| Topic file (learning path, extension) | name of the topic | `selbstlernen/datenstrukturen.md`, `p1/erweiterung-gehaeuse.md` |
-| Image | `images/p<project>-YYYYMMDD-<what>.<ext>` | `images/p2-20270119-ampel.jpg` |
+| Entry for a double lesson | `p<project>/week-YYYYMMDD.md` | `p2/week-20270119.md` |
+| Topic file (learning path, extension) | name of the topic | `self-study/data-structures.md`, `p1/case-extension.md` |
+| Image | `images/p<project>-YYYYMMDD-<what>.<ext>` | `images/p2-20270119-traffic-light.jpg` |
 | Commit message | `P<project> YYYY-MM-DD: <what>` | `P2 2027-01-19: entry and photo` |
 
 - It is **always the date of the double lesson**, even if you finish the entry at home. Anything you add in the same week goes into **the same file**.
@@ -55,7 +55,7 @@ Do you already have files like `p1/woche-01.md` from P1? They stay as they are. 
 
 ## Template for a weekly entry
 
-File `p1/woche-20260921.md` (double lesson on 21 September 2026):
+File `p1/week-20260921.md` (double lesson on 21 September 2026):
 
 ```markdown
 # P1 · 2026-09-21 · Team, Requirements, Kanban
@@ -88,11 +88,11 @@ You also create an entry for a double lesson you **missed**, with the date and b
 # P2 · 2027-01-19 · Soldering
 Book page: [Week 3 · Soldering](https://…)
 
-Nicht anwesend.
+Absent.
 ```
 
 - **Don't give a reason.** Why you were absent is nobody's business in the journal. The excuse goes through the school as usual.
-- Commit message `P2 2027-01-19: nicht anwesend`, by the end of the week, like any other entry.
+- Commit message `P2 2027-01-19: absent`, by the end of the week, like any other entry.
 - You **don't** have to catch up on that lesson's journal task. If you write something about it anyway, it goes into the same file.
 - If the lesson is cancelled **for the whole class** (school event, holidays, no lesson), there is **no** entry: there is exactly one entry for each double lesson that took place.
 

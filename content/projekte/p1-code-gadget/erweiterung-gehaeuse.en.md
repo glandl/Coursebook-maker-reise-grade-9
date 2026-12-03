@@ -10,7 +10,7 @@ weight = 8
 {{% notice style="info" title="What you have at the end" %}}
 - The circuit is soldered onto a perfboard and runs with your unchanged code.
 - An Onshape document with a base and a lid, built from **variables**.
-- A test print, a final print, and in the team repository the folder `gehaeuse/` with measurements, STL files and a licence.
+- A test print, a final print, and in the team repository the folder `case/` with measurements, STL files and a licence.
 - Your journal entry for the extension.
 {{% /notice %}}
 
@@ -22,7 +22,7 @@ In P2 **every** team builds a sensor node with a case. If you do the extension n
 
 | Stage | What | Tool |
 |-------|------|------|
-| 0 | User stories for the case, cards on the Kanban board | `ANFORDERUNGEN.md` |
+| 0 | User stories for the case, cards on the Kanban board | `REQUIREMENTS.md` |
 | 1 | Solder the circuit onto the perfboard | [Soldering & Perfboard]({{% relref "werkzeuge/loeten" %}}) |
 | 2 | Measure | calliper |
 | 3 | Design the model | [Onshape]({{% relref "werkzeuge/onshape" %}}) |
@@ -33,7 +33,7 @@ The order matters: **perfboard first, then the case.** The soldered board sets t
 
 ## Stage 0 · What should the case do?
 
-Write **2–3 user stories** for the case in your `ANFORDERUNGEN.md`, with acceptance criteria you can **measure**. Examples:
+Write **2–3 user stories** for the case in your `REQUIREMENTS.md`, with acceptance criteria you can **measure**. Examples:
 
 ```markdown
 ## Case
@@ -59,14 +59,14 @@ Think of everything that has to reach the outside: **light** for a light sensor,
 
 The perfboard carries the LEDs, resistors, button, buzzer and sensors, plus a **pin header** at the edge. The **Pico stays plugged in** and is connected to the pin header with **female-to-female jumper cables**.
 
-1. Plan on squared paper, photo as `gehaeuse/lochraster-plan.jpg` in the repository.
+1. Plan on squared paper, photo as `case/perfboard-plan.jpg` in the repository.
 2. Solder in pairs as described in [Soldering & Perfboard]({{% relref "werkzeuge/loeten" %}}). The teacher gives the safety briefing first.
 3. **Continuity test**, then connect.
 4. Go through the test protocol in `TESTS.md` again. The pins are the same as in the course wiring, so your code stays unchanged.
 
 ## Stage 2 · Measure
 
-With a **calliper**, measure everything that goes into the case and enter it in `gehaeuse/MASSE.md`:
+With a **calliper**, measure everything that goes into the case and enter it in `case/MEASUREMENTS.md`:
 
 ```markdown
 | Part | Length | Width | Height | Note |
@@ -87,34 +87,34 @@ You measure the **parts**. The inside dimensions of the case are the part dimens
 
 Work through the [Onshape guide]({{% relref "werkzeuge/onshape" %}}), then build your case:
 
-1. Create **variables** from your measurements: `innen_l`, `innen_b`, `innen_h`, `wand`, `spiel`.
+1. Create **variables** from your measurements: `inner_l`, `inner_w`, `inner_h`, `wall`, `clearance`.
 2. Box from the variables, **Shell**, then the **lid** as a second part.
 3. **Openings** from the measurement table, dimensioned from the edge.
 4. **Screw bosses** or supports for the perfboard and the Pico.
 
-**Check:** as a test, change `innen_l` by 10 mm. Does everything move along correctly? If not, a fixed number is hiding somewhere instead of a variable.
+**Check:** as a test, change `inner_l` by 10 mm. Does everything move along correctly? If not, a fixed number is hiding somewhere instead of a variable.
 
-**Parts by others:** if you use something from [Printables](https://www.printables.com/), such as a button cap, check the licence and record it in `gehaeuse/README.md` (see [Reusing parts made by others]({{% relref "werkzeuge/onshape" %}}#reusing-parts-made-by-others)). Your own model gets a licence there too.
+**Parts by others:** if you use something from [Printables](https://www.printables.com/), such as a button cap, check the licence and record it in `case/README.md` (see [Reusing parts made by others]({{% relref "werkzeuge/onshape" %}}#reusing-parts-made-by-others)). Your own model gets a licence there too.
 
 ## Stage 4 · Test print
 
 Printing a whole case takes over an hour. If the button then doesn't fit its hole, that hour is wasted. So print only the **most critical spot** first, e.g. a corner with the button opening and the USB opening.
 
 1. In Onshape, **duplicate** the Part Studio (right-click its tab → **Duplicate**) and use an **Extrude, Remove** there to cut away everything except the critical spot.
-2. Export as `gehaeuse/test-<spot>.stl`, commit, tell the teacher.
+2. Export as `case/test-<spot>.stl`, commit, tell the teacher.
 3. Does it fit? If not: adjust a variable, don't redraw.
 
 ## Stage 5 · Final print, assembly, test
 
-1. Export `gehaeuse/unterteil.stl` (base) and `gehaeuse/deckel.stl` (lid), commit, tell the teacher.
-2. **Each team gets one test print and one final print.** If you need another print, first write under **Changes** in `gehaeuse/README.md` what you changed and why.
+1. Export `case/base.stl` and `case/lid.stl`, commit, tell the teacher.
+2. **Each team gets one test print and one final print.** If you need another print, first write under **Changes** in `case/README.md` what you changed and why.
 3. Assemble and repeat the test protocol from `TESTS.md` **with the case closed**. Then tick off your case stories.
 4. Photos into the repository, add a **Case** section to `README.md`.
 
 ## Journal
 
 {{% notice style="primary" title="Journal task · Case extension" icon="book" %}}
-File `p1/erweiterung-gehaeuse.md`:
+File `p1/case-extension.md`:
 
 ```markdown
 # P1 · Extension · Case · <date>

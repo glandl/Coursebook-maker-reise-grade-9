@@ -10,7 +10,7 @@ Onshape is **parametric**: you don't just draw a shape, you describe it with **d
 ## Part 1 · Account and team document
 
 1. Create a free **Education account as a student** at [onshape.com/en/education](https://www.onshape.com/en/education). Use the **email address your teacher tells you to**.
-2. One person in the team creates a new **Document**, named after your team code + `gehaeuse`, e.g. `265a-team-03-gehaeuse`.
+2. One person in the team creates a new **Document**, named after your team code + `case`, e.g. `265a-team-03-case`.
 3. Use **Share** to invite the other team members and the teacher with **Can edit**. You can all work in the same document at the same time, like a shared online document.
 
 ## Part 2 · The interface
@@ -37,17 +37,17 @@ Mouse: **drag with the right button** = rotate, **scroll wheel** = zoom, **drag 
 
 A case depends on a few dimensions: inside length, width and height, the wall thickness and the clearance. Define them **once** as variables:
 
-1. The **Variable** tool (symbol `(x)`) in the toolbar. Name `innen_l`, value `72 mm`. Check mark.
-2. Do the same for `innen_b`, `innen_h`, `wand` (`2 mm`) and `spiel` (`0.4 mm`).
-3. In any dimension field you can now type **`#innen_l`** instead of a number, with arithmetic too: `#innen_l + 2 * #wand`.
+1. The **Variable** tool (symbol `(x)`) in the toolbar. Name `inner_l`, value `72 mm`. Check mark.
+2. Do the same for `inner_w`, `inner_h`, `wall` (`2 mm`) and `clearance` (`0.4 mm`).
+3. In any dimension field you can now type **`#inner_l`** instead of a number, with arithmetic too: `#inner_l + 2 * #wall`.
 
 If you change a variable later, the whole model is rebuilt. So measure first, then create the variables, then draw.
 
 ## Part 5 · Hollow body and lid
 
-- **Shell**: click the top face of the block (it gets removed), thickness `#wand`. The block becomes an open shell.
+- **Shell**: click the top face of the block (it gets removed), thickness `#wall`. The block becomes an open shell.
 - **Lid**: new sketch on the top edge, a rectangle in outside dimensions, **Extrude** with the option **New** (not **Add**), so you get a **second part**.
-- **A rim on the lid**, so it doesn't slide: a narrow ridge pointing down that fits inside the shell, with `#spiel` of space to the wall.
+- **A rim on the lid**, so it doesn't slide: a narrow ridge pointing down that fits inside the shell, with `#clearance` of space to the wall.
 
 ## Part 6 · Openings and mounting
 
@@ -70,7 +70,7 @@ If you change a variable later, the whole model is rebuilt. So measure first, th
 
 1. Under **Parts** on the left, right-click a part, then **Export**.
 2. Format **STL**, unit **millimetre**. Export each part separately.
-3. Put the files in the team repository, folder `gehaeuse/`, e.g. `gehaeuse/unterteil.stl` (base) and `gehaeuse/deckel.stl` (lid), and commit.
+3. Put the files in the team repository, folder `case/`, e.g. `case/base.stl` and `case/lid.stl`, and commit.
 
 The teacher prepares the files for the printer and prints them.
 
@@ -85,7 +85,7 @@ The teacher prepares the files for the printer and prints them.
 | **NC** | non-commercial |
 | **ND** | no changes, so no remix |
 
-Write in `gehaeuse/README.md` **what** you used, **from whom**, with a **link** and the **licence**. And give your own model a licence too, e.g. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Write in `case/README.md` **what** you used, **from whom**, with a **link** and the **licence**. And give your own model a licence too, e.g. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Keep learning
 
