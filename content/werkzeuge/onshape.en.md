@@ -90,3 +90,4 @@ Write in `case/README.md` **what** you used, **from whom**, with a **link** and 
 ## Keep learning
 
 - [Onshape Learning Center](https://learn.onshape.com/): free courses and videos, e.g. on sketches and Part Studios
+- [Video tutorial series on YouTube](https://www.youtube.com/watch?v=gloEpUt8_RM&list=PLw48L7HmCgMLBuNFmJOGZYsJtjEEr83jm)

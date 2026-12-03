@@ -94,3 +94,4 @@ Schreib in `gehaeuse/README.md`, **was** du übernommen hast, **von wem**, mit *
 ## Zum Weiterlernen
 
 - [Onshape Learning Center](https://learn.onshape.com/): kostenlose Kurse und Videos, Englisch, z. B. zu Sketches und Part Studios
+- [Video-Tutorial-Reihe auf YouTube](https://www.youtube.com/watch?v=gloEpUt8_RM&list=PLw48L7HmCgMLBuNFmJOGZYsJtjEEr83jm) (Englisch)
